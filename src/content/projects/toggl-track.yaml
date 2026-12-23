@@ -1,0 +1,18 @@
+# Catalog entry for "Toggl Track".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Toggl Track
+description: The time-tracking service.
+category: other
+languages: []
+status: not-yet
+alternatives:
+  - name: Furtherance
+    description: Time tracking.
+    repository: https://github.com/unobserved-io/Furtherance
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/unobserved-io/Furtherance
+updatedAt: 2026-12-23

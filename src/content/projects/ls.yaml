@@ -1,0 +1,34 @@
+# Catalog entry for "ls".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: ls
+description: List directory contents — the classic ls tool.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: eza
+    description: Printing directory contents.
+    repository: https://github.com/eza-community/eza
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+  - name: lsd
+    description: Listing files with icons.
+    repository: https://github.com/lsd-rs/lsd
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+  - name: nat
+    description: Browsing directories.
+    repository: https://github.com/willdoescode/nat
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/eza-community/eza
+  - label: Repository
+    url: https://github.com/lsd-rs/lsd
+  - label: Repository
+    url: https://github.com/willdoescode/nat
+updatedAt: 2026-12-23

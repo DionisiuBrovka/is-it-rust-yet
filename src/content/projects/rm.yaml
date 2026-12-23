@@ -1,0 +1,18 @@
+# Catalog entry for "rm".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: rm
+description: Remove files and directories.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: rip
+    description: Deletion with recovery.
+    repository: https://github.com/nivekuil/rip
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/nivekuil/rip
+updatedAt: 2026-12-23

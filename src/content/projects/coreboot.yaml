@@ -1,0 +1,18 @@
+# Catalog entry for "coreboot".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: coreboot
+description: The open-source firmware platform.
+category: cli-tools
+languages: []
+status: partial
+alternatives:
+  - name: oreboot
+    description: A coreboot firmware fork with code migrated to Rust.
+    repository: https://github.com/oreboot/oreboot
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/oreboot/oreboot
+updatedAt: 2026-12-23

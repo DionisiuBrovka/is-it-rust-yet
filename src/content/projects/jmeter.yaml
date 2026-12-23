@@ -1,0 +1,18 @@
+# Catalog entry for "jMeter".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: jMeter
+description: The Apache load-testing tool.
+category: development-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: drill
+    description: HTTP load testing.
+    repository: https://github.com/fcsonline/drill
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/fcsonline/drill
+updatedAt: 2026-12-23

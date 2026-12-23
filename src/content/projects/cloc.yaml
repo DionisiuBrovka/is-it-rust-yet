@@ -1,0 +1,18 @@
+# Catalog entry for "cloc".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: cloc
+description: Count lines of source code, blanks and comments.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: tokei
+    description: Counting source-code lines.
+    repository: https://github.com/XAMPPRocky/tokei
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/XAMPPRocky/tokei
+updatedAt: 2026-12-23

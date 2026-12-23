@@ -1,0 +1,32 @@
+# Catalog entry for "Firefox".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Firefox
+description: Mozilla's Firefox web browser.
+category: browsers
+languages:
+  - C++
+status: partial
+alternatives:
+  - name: encoding_rs
+    description: A replacement for the uconv character-encoding converter.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+  - name: MP4 parser
+    description: Reading MP4 video metadata in the browser.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+  - name: Stylo
+    description: CSS style computation in the Gecko engine.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Reference
+    url: https://bugzilla.mozilla.org/show_bug.cgi?id=1261841
+  - label: Blog post
+    url: https://blog.mozilla.org/en/firefox/put-trust-rust-shipping-now-firefox/
+  - label: Reference
+    url: https://hacks.mozilla.org/2019/02/rewriting-a-browser-component-in-rust/
+updatedAt: 2026-12-23

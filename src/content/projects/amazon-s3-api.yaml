@@ -1,0 +1,18 @@
+# Catalog entry for "Amazon S3 API".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Amazon S3 API
+description: AWS's object-storage API.
+category: infrastructure
+languages: []
+status: partial
+alternatives:
+  - name: RustFS
+    description: An independent object store with an S3-compatible API.
+    repository: https://github.com/rustfs/rustfs/blob/main/README.md
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/rustfs/rustfs/blob/main/README.md
+updatedAt: 2026-12-23

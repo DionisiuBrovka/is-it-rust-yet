@@ -1,0 +1,18 @@
+# Catalog entry for "Sentry".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Sentry
+description: The error-tracking and monitoring platform.
+category: infrastructure
+languages:
+  - Python
+status: partial
+alternatives:
+  - name: Source map processing
+    description: Source-map processing while ingesting errors.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Blog post
+    url: https://blog.sentry.io/fixing-python-performance-with-rust/
+updatedAt: 2026-12-23

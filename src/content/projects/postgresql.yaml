@@ -1,0 +1,18 @@
+# Catalog entry for "PostgreSQL".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: PostgreSQL
+description: The advanced open-source relational database.
+category: databases
+languages: []
+status: partial
+alternatives:
+  - name: pgrust
+    description: An implementation of PostgreSQL.
+    repository: https://github.com/malisper/pgrust
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/malisper/pgrust
+updatedAt: 2026-12-23

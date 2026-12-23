@@ -1,0 +1,26 @@
+# Catalog entry for "diff".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: diff
+description: Compare files line by line.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: delta
+    description: Highlighting changes in Git and diff output.
+    repository: https://github.com/dandavison/delta
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+  - name: difftastic
+    description: Syntax-aware file comparison.
+    repository: https://github.com/Wilfred/difftastic
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/dandavison/delta
+  - label: Repository
+    url: https://github.com/Wilfred/difftastic
+updatedAt: 2026-12-23

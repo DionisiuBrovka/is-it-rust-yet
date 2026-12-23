@@ -79,8 +79,8 @@ export const projectSchema = z.object({
   name: z.string().min(1),
   description: z.string().min(1),
   category: categorySchema,
-  /** Original languages of the project, e.g. ["C", "C++"]. */
-  languages: z.array(z.string().min(1)).min(1, 'list at least one original language'),
+  /** Original languages of the project, e.g. ["C", "C++"]. Empty when unknown. */
+  languages: z.array(z.string().min(1)).default([]),
   website: z.url().optional(),
   repository: z.url().optional(),
   license: z.string().min(1).optional(),

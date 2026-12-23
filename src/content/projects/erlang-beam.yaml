@@ -1,0 +1,18 @@
+# Catalog entry for "Erlang / BEAM".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Erlang / BEAM
+description: The Erlang language and its BEAM runtime.
+category: other
+languages: []
+status: partial
+alternatives:
+  - name: Firefly
+    description: An alternative compiler and runtime.
+    repository: https://github.com/GetFirefly/firefly
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/GetFirefly/firefly
+updatedAt: 2026-12-23

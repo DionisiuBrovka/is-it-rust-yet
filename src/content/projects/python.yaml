@@ -1,0 +1,18 @@
+# Catalog entry for "Python".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Python
+description: The Python programming language.
+category: other
+languages: []
+status: partial
+alternatives:
+  - name: RustPython
+    description: A Python interpreter.
+    repository: https://github.com/RustPython/RustPython
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/RustPython/RustPython
+updatedAt: 2026-12-23

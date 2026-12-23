@@ -1,0 +1,18 @@
+# Catalog entry for "sudo".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: sudo
+description: Run commands as another user.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: please
+    description: Running commands with delegated privileges.
+    repository: https://gitlab.com/edneville/please
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://gitlab.com/edneville/please
+updatedAt: 2026-12-23

@@ -1,0 +1,19 @@
+# Catalog entry for "dav1d".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: dav1d
+description: The AV1 video decoder.
+category: multimedia
+languages:
+  - C
+status: partial
+alternatives:
+  - name: rav1d
+    description: A port of the AV1 video decoder.
+    repository: https://github.com/memorysafety/rav1d/blob/main/README.md
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/memorysafety/rav1d/blob/main/README.md
+updatedAt: 2026-12-23

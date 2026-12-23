@@ -1,0 +1,18 @@
+# Catalog entry for "SimCity 4".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: SimCity 4
+description: The city-building simulation.
+category: games
+languages: []
+status: in-progress
+alternatives:
+  - name: OpenSC4
+    description: Partial replacement of the simulation subsystems.
+    repository: https://github.com/tloriato/OpenSC4
+    status: in-progress
+    implementationType: independent
+    compatibility: low
+sources:
+  - label: Repository
+    url: https://github.com/tloriato/OpenSC4
+updatedAt: 2026-12-23

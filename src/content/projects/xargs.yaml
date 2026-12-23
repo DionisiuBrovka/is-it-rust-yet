@@ -1,0 +1,18 @@
+# Catalog entry for "xargs".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: xargs
+description: Build and execute command lines from input.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: rargs
+    description: Parallel execution of commands.
+    repository: https://github.com/lotabout/rargs
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/lotabout/rargs
+updatedAt: 2026-12-23

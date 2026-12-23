@@ -1,0 +1,18 @@
+# Catalog entry for "runc".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: runc
+description: The CLI runtime for OCI containers.
+category: infrastructure
+languages: []
+status: partial
+alternatives:
+  - name: youki
+    description: An OCI container runtime.
+    repository: https://github.com/youki-dev/youki
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/youki-dev/youki
+updatedAt: 2026-12-23

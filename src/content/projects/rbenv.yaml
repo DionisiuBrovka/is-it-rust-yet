@@ -1,0 +1,18 @@
+# Catalog entry for "rbenv".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: rbenv
+description: The Ruby version manager.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: frum
+    description: Managing Ruby versions.
+    repository: https://github.com/TaKO8Ki/frum
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/TaKO8Ki/frum
+updatedAt: 2026-12-23

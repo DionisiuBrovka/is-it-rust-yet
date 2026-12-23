@@ -1,0 +1,18 @@
+# Catalog entry for "cat".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: cat
+description: Concatenate and print file contents.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: bat
+    description: Viewing files with syntax highlighting.
+    repository: https://github.com/sharkdp/bat
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/sharkdp/bat
+updatedAt: 2026-12-23

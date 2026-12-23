@@ -1,0 +1,18 @@
+# Catalog entry for "Go".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Go
+description: The Go programming language and toolchain.
+category: other
+languages: []
+status: partial
+alternatives:
+  - name: Goscript
+    description: An embeddable implementation of the Go language.
+    repository: https://github.com/oxfeeefeee/goscript
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/oxfeeefeee/goscript
+updatedAt: 2026-12-23

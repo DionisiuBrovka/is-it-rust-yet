@@ -1,0 +1,19 @@
+# Catalog entry for "Zopfli".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Zopfli
+description: The zlib-compatible compression optimizer.
+category: libraries
+languages:
+  - C
+status: partial
+alternatives:
+  - name: zopfli
+    description: An implementation of the compression algorithm.
+    repository: https://github.com/zopfli-rs/zopfli
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/zopfli-rs/zopfli
+updatedAt: 2026-12-23

@@ -1,0 +1,19 @@
+# Catalog entry for "Bash".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Bash
+description: The Bourne-Again shell, default on most Linux systems.
+category: cli-tools
+languages:
+  - C
+status: partial
+alternatives:
+  - name: brush
+    description: A shell with Bash syntax support.
+    repository: https://github.com/reubeno/brush
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/reubeno/brush
+updatedAt: 2026-12-23

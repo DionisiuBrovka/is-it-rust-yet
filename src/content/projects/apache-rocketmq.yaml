@@ -1,0 +1,18 @@
+# Catalog entry for "Apache RocketMQ".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Apache RocketMQ
+description: The Apache messaging and streaming platform.
+category: infrastructure
+languages: []
+status: partial
+alternatives:
+  - name: rocketmq-rust
+    description: An implementation of the RocketMQ messaging system.
+    repository: https://github.com/mxsm/rocketmq-rust
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/mxsm/rocketmq-rust
+updatedAt: 2026-12-23

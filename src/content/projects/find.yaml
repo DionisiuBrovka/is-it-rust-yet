@@ -1,0 +1,18 @@
+# Catalog entry for "find".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: find
+description: Search for files in a directory hierarchy.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: fd
+    description: Finding files.
+    repository: https://github.com/sharkdp/fd
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/sharkdp/fd
+updatedAt: 2026-12-23

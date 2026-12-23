@@ -1,0 +1,34 @@
+# Catalog entry for "top".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: top
+description: Monitor processes and system resources — the classic top.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: bottom
+    description: Monitoring system resources.
+    repository: https://github.com/ClementTsang/bottom
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+  - name: ytop
+    description: A terminal resource monitor.
+    repository: https://github.com/cjbassi/ytop
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+  - name: zenith
+    description: Monitoring processes and resources.
+    repository: https://github.com/bvaisvil/zenith
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/ClementTsang/bottom
+  - label: Repository
+    url: https://github.com/cjbassi/ytop
+  - label: Repository
+    url: https://github.com/bvaisvil/zenith
+updatedAt: 2026-12-23

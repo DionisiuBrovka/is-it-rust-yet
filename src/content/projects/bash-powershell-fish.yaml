@@ -1,0 +1,26 @@
+# Catalog entry for "bash/PowerShell/fish".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: bash/PowerShell/fish
+description: Command shells from the bash, PowerShell and fish families.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: ion
+    description: A shell for the Redox project.
+    repository: https://github.com/redox-os/ion
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+  - name: nushell
+    description: A shell with structured data.
+    repository: https://github.com/nushell/nushell/
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/redox-os/ion
+  - label: Repository
+    url: https://github.com/nushell/nushell/
+updatedAt: 2026-12-23

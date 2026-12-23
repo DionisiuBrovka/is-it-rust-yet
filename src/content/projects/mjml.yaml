@@ -1,0 +1,18 @@
+# Catalog entry for "mjml".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: mjml
+description: The markup language for responsive emails.
+category: libraries
+languages: []
+status: partial
+alternatives:
+  - name: mrml
+    description: Rendering MJML email templates.
+    repository: https://github.com/jdrouet/mrml
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/jdrouet/mrml
+updatedAt: 2026-12-23

@@ -1,0 +1,26 @@
+# Catalog entry for "cut".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: cut
+description: Select sections of each line of a file.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: choose
+    description: Choosing fields from lines.
+    repository: https://github.com/theryangeary/choose
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+  - name: hck
+    description: Extracting columns from text.
+    repository: https://github.com/sstadick/hck
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/theryangeary/choose
+  - label: Repository
+    url: https://github.com/sstadick/hck
+updatedAt: 2026-12-23

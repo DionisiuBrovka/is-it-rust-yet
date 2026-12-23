@@ -1,0 +1,18 @@
+# Catalog entry for "ShellCheck".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: ShellCheck
+description: The shell script static analysis tool.
+category: development-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: Shellharden
+    description: Analyzing and fixing shell scripts.
+    repository: https://github.com/anordal/shellharden
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/anordal/shellharden
+updatedAt: 2026-12-23

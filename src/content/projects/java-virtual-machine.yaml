@@ -1,0 +1,18 @@
+# Catalog entry for "Java Virtual Machine".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Java Virtual Machine
+description: The Java bytecode virtual machine.
+category: other
+languages: []
+status: partial
+alternatives:
+  - name: Ristretto
+    description: A virtual machine for Java.
+    repository: https://github.com/theseus-rs/ristretto
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/theseus-rs/ristretto
+updatedAt: 2026-12-23

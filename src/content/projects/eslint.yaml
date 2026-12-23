@@ -1,0 +1,26 @@
+# Catalog entry for "ESLint".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: ESLint
+description: The pluggable linter for JavaScript and TypeScript.
+category: development-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: deno_lint
+    description: Static analysis for JavaScript and TypeScript.
+    repository: https://github.com/denoland/deno_lint
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+  - name: RSLint
+    description: Static analysis for JavaScript.
+    repository: https://github.com/rslint/rslint
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/denoland/deno_lint
+  - label: Repository
+    url: https://github.com/rslint/rslint
+updatedAt: 2026-12-23

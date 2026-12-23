@@ -1,0 +1,18 @@
+# Catalog entry for "Mozilla source-map".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Mozilla source-map
+description: Mozilla's source-map parsing tooling.
+category: libraries
+languages:
+  - JavaScript
+status: partial
+alternatives:
+  - name: Rust / WebAssembly
+    description: Parsing source maps via Rust and WebAssembly.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Reference
+    url: https://hacks.mozilla.org/2018/01/oxidizing-source-maps-with-rust-and-webassembly/
+updatedAt: 2026-12-23

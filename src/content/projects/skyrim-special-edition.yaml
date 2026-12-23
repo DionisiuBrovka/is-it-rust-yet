@@ -1,0 +1,18 @@
+# Catalog entry for "Skyrim Special Edition".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Skyrim Special Edition
+description: The open-world action RPG.
+category: games
+languages: []
+status: in-progress
+alternatives:
+  - name: Mudcrab
+    description: An independent game engine built on Bevy.
+    repository: https://github.com/Mudcrab-Team/mudcrab
+    status: in-progress
+    implementationType: independent
+    compatibility: low
+sources:
+  - label: Repository
+    url: https://github.com/Mudcrab-Team/mudcrab
+updatedAt: 2026-12-23

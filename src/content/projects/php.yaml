@@ -1,0 +1,19 @@
+# Catalog entry for "PHP".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: PHP
+description: The server-side web scripting language.
+category: other
+languages:
+  - C
+status: partial
+alternatives:
+  - name: php-rs
+    description: A PHP interpreter.
+    repository: https://github.com/wudi/php-rs
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/wudi/php-rs
+updatedAt: 2026-12-23

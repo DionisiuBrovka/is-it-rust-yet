@@ -1,0 +1,19 @@
+# Catalog entry for "OpenAI Codex CLI".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: OpenAI Codex CLI
+description: OpenAI's terminal-based coding agent client.
+category: development-tools
+languages:
+  - TypeScript
+status: rewritten
+alternatives:
+  - name: Codex CLI (Rust)
+    description: The terminal client for Codex.
+    repository: https://github.com/openai/codex/discussions/1174
+    status: rewritten
+    implementationType: official
+    compatibility: drop-in
+sources:
+  - label: Repository
+    url: https://github.com/openai/codex/discussions/1174
+updatedAt: 2026-12-23

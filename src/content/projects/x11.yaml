@@ -1,0 +1,18 @@
+# Catalog entry for "X11".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: X11
+description: The X Window System protocol and server.
+category: desktop-applications
+languages: []
+status: partial
+alternatives:
+  - name: yserver
+    description: A window-system server.
+    repository: https://github.com/joske/yserver
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/joske/yserver
+updatedAt: 2026-12-23

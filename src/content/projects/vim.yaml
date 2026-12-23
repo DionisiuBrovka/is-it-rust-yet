@@ -1,0 +1,26 @@
+# Catalog entry for "Vim".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Vim
+description: The highly configurable modal text editor.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: Amp
+    description: A modal text editor.
+    repository: https://github.com/jmacdonald/amp
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+  - name: Helix
+    description: A modal editor with LSP support.
+    repository: https://github.com/helix-editor/helix
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/jmacdonald/amp
+  - label: Repository
+    url: https://github.com/helix-editor/helix
+updatedAt: 2026-12-23

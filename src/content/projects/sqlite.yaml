@@ -1,0 +1,19 @@
+# Catalog entry for "SQLite".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: SQLite
+description: The embedded relational database engine.
+category: databases
+languages:
+  - C
+status: partial
+alternatives:
+  - name: Turso
+    description: An engine with SQLite format support.
+    repository: https://github.com/tursodatabase/turso
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/tursodatabase/turso
+updatedAt: 2026-12-23

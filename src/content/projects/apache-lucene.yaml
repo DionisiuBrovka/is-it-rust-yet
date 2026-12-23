@@ -1,0 +1,18 @@
+# Catalog entry for "Apache Lucene".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Apache Lucene
+description: The Java search library engine.
+category: libraries
+languages: []
+status: not-yet
+alternatives:
+  - name: Tantivy
+    description: A full-text search library.
+    repository: https://github.com/quickwit-oss/tantivy
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/quickwit-oss/tantivy
+updatedAt: 2026-12-23

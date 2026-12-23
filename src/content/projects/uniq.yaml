@@ -1,0 +1,18 @@
+# Catalog entry for "uniq".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: uniq
+description: Report or remove repeated lines.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: huniq
+    description: Removing repeated lines.
+    repository: https://github.com/koraa/huniq
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/koraa/huniq
+updatedAt: 2026-12-23

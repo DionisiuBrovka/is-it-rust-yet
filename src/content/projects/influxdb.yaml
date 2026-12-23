@@ -1,0 +1,18 @@
+# Catalog entry for "InfluxDB".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: InfluxDB
+description: InfluxDB's time-series platform.
+category: databases
+languages:
+  - Go
+status: partial
+alternatives:
+  - name: InfluxDB 3 engine
+    description: The time-series database engine.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Blog post
+    url: https://www.influxdata.com/blog/influxdata-announces-influxdb-3-oss-ga/
+updatedAt: 2026-12-23

@@ -1,0 +1,18 @@
+# Catalog entry for "InfluxDB Cloud Dedicated".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: InfluxDB Cloud Dedicated
+description: InfluxDB's managed cloud offering.
+category: infrastructure
+languages:
+  - Go
+status: partial
+alternatives:
+  - name: Management API
+    description: The resource and account management API.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Blog post
+    url: https://www.influxdata.com/blog/rust-monolith-migration-influxdb/
+updatedAt: 2026-12-23

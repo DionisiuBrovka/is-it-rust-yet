@@ -1,0 +1,26 @@
+# Catalog entry for "bc".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: bc
+description: The calculator with arbitrary-precision arithmetic.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: cpc
+    description: A calculator with unit support.
+    repository: https://github.com/probablykasper/cpc
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+  - name: eva
+    description: An expression calculator.
+    repository: https://github.com/oppiliappan/eva
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/probablykasper/cpc
+  - label: Repository
+    url: https://github.com/oppiliappan/eva
+updatedAt: 2026-12-23

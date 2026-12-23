@@ -1,0 +1,18 @@
+# Catalog entry for "GitHub Copilot".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: GitHub Copilot
+description: GitHub's AI pair-programming service.
+category: development-tools
+languages:
+  - TypeScript
+status: in-progress
+alternatives:
+  - name: Copilot runtime
+    description: Migrating the agent runtime to Rust.
+    status: in-progress
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://blog.github.com/ai-and-ml/generative-ai/migrating-the-github-copilot-runtime-to-rust-using-copilot/
+updatedAt: 2026-12-23

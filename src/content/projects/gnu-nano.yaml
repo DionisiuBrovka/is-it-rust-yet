@@ -1,0 +1,19 @@
+# Catalog entry for "GNU nano".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: GNU nano
+description: The small, friendly console text editor.
+category: cli-tools
+languages:
+  - C
+status: partial
+alternatives:
+  - name: nano-rs
+    description: A console text editor reimplementation.
+    repository: https://github.com/faratech/nano-rs
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/faratech/nano-rs
+updatedAt: 2026-12-23

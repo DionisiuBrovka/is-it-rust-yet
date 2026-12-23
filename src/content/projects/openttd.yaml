@@ -1,0 +1,19 @@
+# Catalog entry for "OpenTTD".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: OpenTTD
+description: The open-source transport-tycoon simulation.
+category: games
+languages:
+  - C++
+status: in-progress
+alternatives:
+  - name: openttd-rust
+    description: An experimental port of components in an independent fork.
+    repository: https://github.com/fetch-laboratories/openttd-rust
+    status: in-progress
+    implementationType: independent
+    compatibility: low
+sources:
+  - label: Repository
+    url: https://github.com/fetch-laboratories/openttd-rust
+updatedAt: 2026-12-23

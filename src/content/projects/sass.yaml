@@ -1,0 +1,26 @@
+# Catalog entry for "Sass".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Sass
+description: The Sass extension of CSS with a compiler toolchain.
+category: development-tools
+languages: []
+status: partial
+alternatives:
+  - name: grass
+    description: A Sass compiler.
+    repository: https://github.com/connorskees/grass
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+  - name: rsass
+    description: A Sass compiler.
+    repository: https://github.com/kaj/rsass
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/connorskees/grass
+  - label: Repository
+    url: https://github.com/kaj/rsass
+updatedAt: 2026-12-23

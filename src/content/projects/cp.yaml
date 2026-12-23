@@ -1,0 +1,18 @@
+# Catalog entry for "cp".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: cp
+description: Copy files and directories.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: xcp
+    description: Copying files.
+    repository: https://github.com/tarka/xcp
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/tarka/xcp
+updatedAt: 2026-12-23

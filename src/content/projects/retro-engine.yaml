@@ -1,0 +1,18 @@
+# Catalog entry for "Retro Engine".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Retro Engine
+description: Sega's Retro Engine (RSDK v4).
+category: games
+languages: []
+status: partial
+alternatives:
+  - name: retroengine-rs
+    description: An engine for RSDK v4 data.
+    repository: https://github.com/IntelOrca/retroengine-rs
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/IntelOrca/retroengine-rs
+updatedAt: 2026-12-23

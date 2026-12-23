@@ -1,0 +1,19 @@
+# Catalog entry for "Wolfenstein 3D".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Wolfenstein 3D
+description: The id Software game that started it all.
+category: games
+languages:
+  - C
+status: partial
+alternatives:
+  - name: Iron Wolf
+    description: A port of the game engine.
+    repository: https://github.com/Ragnaroek/iron-wolf
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/Ragnaroek/iron-wolf
+updatedAt: 2026-12-23

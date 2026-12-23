@@ -1,0 +1,18 @@
+# Catalog entry for "Android".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Android
+description: Google's mobile operating system.
+category: operating-systems
+languages:
+  - C++
+status: partial
+alternatives:
+  - name: Keystore2
+    description: Android's key-store system service, migrated to Rust.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Blog post
+    url: https://security.googleblog.com/2022/12/memory-safe-languages-in-android-13.html
+updatedAt: 2026-12-23

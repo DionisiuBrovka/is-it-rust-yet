@@ -1,0 +1,19 @@
+# Catalog entry for "Prince of Persia".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Prince of Persia
+description: The classic platformer (Apple II original).
+category: games
+languages:
+  - Assembly
+status: in-progress
+alternatives:
+  - name: pop-rs
+    description: A port of the original Apple II version.
+    repository: https://github.com/sunsided/pop-rs/blob/main/README.md
+    status: in-progress
+    implementationType: independent
+    compatibility: low
+sources:
+  - label: Repository
+    url: https://github.com/sunsided/pop-rs/blob/main/README.md
+updatedAt: 2026-12-23

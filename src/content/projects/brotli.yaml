@@ -1,0 +1,19 @@
+# Catalog entry for "Brotli".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Brotli
+description: The Brotli compression format and reference implementation.
+category: libraries
+languages:
+  - C
+status: partial
+alternatives:
+  - name: rust-brotli
+    description: Brotli compression and decompression.
+    repository: https://github.com/dropbox/rust-brotli
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/dropbox/rust-brotli
+updatedAt: 2026-12-23

@@ -1,0 +1,18 @@
+# Catalog entry for "tmux".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: tmux
+description: The terminal multiplexer.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: Zellij
+    description: A terminal multiplexer.
+    repository: https://github.com/zellij-org/zellij
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/zellij-org/zellij
+updatedAt: 2026-12-23

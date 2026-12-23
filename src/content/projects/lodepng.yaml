@@ -1,0 +1,19 @@
+# Catalog entry for "LodePNG".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: LodePNG
+description: A small C library for PNG encoding and decoding.
+category: multimedia
+languages:
+  - C
+status: partial
+alternatives:
+  - name: lodepng-rust
+    description: PNG encoding and decoding.
+    repository: https://github.com/kornelski/lodepng-rust
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/kornelski/lodepng-rust
+updatedAt: 2026-12-23

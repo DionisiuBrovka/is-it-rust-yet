@@ -1,0 +1,19 @@
+# Catalog entry for "GNU findutils".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: GNU findutils
+description: GNU's file and text search utilities.
+category: cli-tools
+languages:
+  - C
+status: partial
+alternatives:
+  - name: uutils findutils
+    description: File search and result processing.
+    repository: https://github.com/uutils/findutils/blob/main/README.md
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/uutils/findutils/blob/main/README.md
+updatedAt: 2026-12-23

@@ -1,0 +1,26 @@
+# Catalog entry for "du".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: du
+description: Estimate file space usage.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: dua
+    description: Interactive analysis of used space.
+    repository: https://github.com/Byron/dua-cli
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+  - name: dust
+    description: Visualizing directory sizes.
+    repository: https://github.com/bootandy/dust
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/Byron/dua-cli
+  - label: Repository
+    url: https://github.com/bootandy/dust
+updatedAt: 2026-12-23

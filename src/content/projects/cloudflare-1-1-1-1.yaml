@@ -1,0 +1,17 @@
+# Catalog entry for "Cloudflare 1.1.1.1".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Cloudflare 1.1.1.1
+description: Cloudflare's public recursive DNS resolver.
+category: networking
+languages: []
+status: partial
+alternatives:
+  - name: DNS resolver
+    description: DNS request handling inside the resolver infrastructure.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Blog post
+    url: https://blog.cloudflare.com/big-pineapple-intro/
+updatedAt: 2026-12-23

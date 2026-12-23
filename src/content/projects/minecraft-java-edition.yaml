@@ -1,0 +1,19 @@
+# Catalog entry for "Minecraft Java Edition".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Minecraft Java Edition
+description: Mojang's sandbox game, Java edition.
+category: games
+languages:
+  - Java
+status: partial
+alternatives:
+  - name: Pumpkin
+    description: A game server implementation.
+    repository: https://github.com/pumpkin-mc/pumpkin
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/pumpkin-mc/pumpkin
+updatedAt: 2026-12-23

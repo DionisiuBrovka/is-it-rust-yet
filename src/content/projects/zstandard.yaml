@@ -1,0 +1,19 @@
+# Catalog entry for "Zstandard".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Zstandard
+description: Facebook's fast real-time compression algorithm.
+category: libraries
+languages:
+  - C
+status: partial
+alternatives:
+  - name: ruzstd
+    description: An implementation of the Zstandard format.
+    repository: https://github.com/killingspark/zstd-rs
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/killingspark/zstd-rs
+updatedAt: 2026-12-23

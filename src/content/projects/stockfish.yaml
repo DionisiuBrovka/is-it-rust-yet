@@ -1,0 +1,18 @@
+# Catalog entry for "Stockfish".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Stockfish
+description: The strong open-source chess engine.
+category: games
+languages: []
+status: partial
+alternatives:
+  - name: Pleco
+    description: A chess engine based on Stockfish ideas.
+    repository: https://github.com/pleco-rs/Pleco
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/pleco-rs/Pleco
+updatedAt: 2026-12-23

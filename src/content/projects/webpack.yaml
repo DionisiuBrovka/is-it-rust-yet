@@ -1,0 +1,19 @@
+# Catalog entry for "webpack".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: webpack
+description: The JavaScript module bundler.
+category: development-tools
+languages:
+  - JavaScript
+status: partial
+alternatives:
+  - name: Rspack
+    description: A bundler compatible with webpack APIs and plugins.
+    repository: https://github.com/web-infra-dev/rspack
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/web-infra-dev/rspack
+updatedAt: 2026-12-23

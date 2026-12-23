@@ -1,0 +1,18 @@
+# Catalog entry for "pip / pip-tools".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: pip / pip-tools
+description: The Python package installer and dependency tooling.
+category: development-tools
+languages:
+  - Python
+status: not-yet
+alternatives:
+  - name: uv
+    description: A package manager with a pip-compatible interface.
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Blog post
+    url: https://astral.sh/blog/uv
+updatedAt: 2026-12-23

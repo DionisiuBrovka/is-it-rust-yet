@@ -1,0 +1,18 @@
+# Catalog entry for "Adobe Flash Player".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Adobe Flash Player
+description: Adobe's multimedia platform for web content.
+category: multimedia
+languages: []
+status: partial
+alternatives:
+  - name: Ruffle
+    description: A player for SWF files.
+    repository: https://github.com/ruffle-rs/ruffle
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/ruffle-rs/ruffle
+updatedAt: 2026-12-23

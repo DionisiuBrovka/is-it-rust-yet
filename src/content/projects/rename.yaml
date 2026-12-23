@@ -1,0 +1,18 @@
+# Catalog entry for "rename".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: rename
+description: Batch-rename files with patterns.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: rnr
+    description: Mass-renaming files.
+    repository: https://github.com/ismaelgv/rnr
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/ismaelgv/rnr
+updatedAt: 2026-12-23

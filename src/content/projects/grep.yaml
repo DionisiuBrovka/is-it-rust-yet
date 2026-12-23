@@ -1,0 +1,18 @@
+# Catalog entry for "grep".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: grep
+description: Search text using patterns.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: ripgrep
+    description: Searching text in files.
+    repository: https://github.com/BurntSushi/ripgrep
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/BurntSushi/ripgrep
+updatedAt: 2026-12-23

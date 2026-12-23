@@ -1,0 +1,18 @@
+# Catalog entry for "Relay".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Relay
+description: Meta's GraphQL client for React.
+category: development-tools
+languages:
+  - JavaScript
+status: partial
+alternatives:
+  - name: Relay Compiler
+    description: The GraphQL query compiler.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Blog post
+    url: https://relay.dev/blog/2021/12/08/introducing-the-new-relay-compiler/
+updatedAt: 2026-12-23

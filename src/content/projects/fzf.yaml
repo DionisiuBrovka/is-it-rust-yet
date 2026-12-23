@@ -1,0 +1,18 @@
+# Catalog entry for "fzf".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: fzf
+description: The command-line fuzzy finder.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: skim
+    description: Fuzzy searching in the terminal.
+    repository: https://github.com/skim-rs/skim
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/skim-rs/skim
+updatedAt: 2026-12-23

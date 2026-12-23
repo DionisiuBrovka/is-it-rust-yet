@@ -1,0 +1,18 @@
+# Catalog entry for "Ruby".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Ruby
+description: The dynamic object-oriented programming language.
+category: other
+languages: []
+status: partial
+alternatives:
+  - name: Artichoke
+    description: A language implementation with a mixed Rust/mruby stack.
+    repository: https://github.com/artichoke/artichoke
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/artichoke/artichoke
+updatedAt: 2026-12-23

@@ -1,0 +1,19 @@
+# Catalog entry for "TeX".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: TeX
+description: Donald Knuth's typesetting system.
+category: other
+languages:
+  - WEB
+status: partial
+alternatives:
+  - name: tex-rust
+    description: An implementation of the typesetting system.
+    repository: https://github.com/arusson/tex-rust
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/arusson/tex-rust
+updatedAt: 2026-12-23

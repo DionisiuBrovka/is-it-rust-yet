@@ -1,0 +1,35 @@
+# Catalog entry for "sed".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: sed
+description: The stream editor for filtering and transforming text.
+category: cli-tools
+languages:
+  - C
+status: partial
+alternatives:
+  - name: sed-rs
+    description: A stream text editor.
+    repository: https://github.com/quinnjr/sed-rs
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+  - name: sad
+    description: Interactive text replacement.
+    repository: https://github.com/ms-jpq/sad
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+  - name: sd
+    description: Search and replace by pattern.
+    repository: https://github.com/chmln/sd
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/quinnjr/sed-rs
+  - label: Repository
+    url: https://github.com/ms-jpq/sad
+  - label: Repository
+    url: https://github.com/chmln/sd
+updatedAt: 2026-12-23

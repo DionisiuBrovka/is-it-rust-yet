@@ -239,7 +239,7 @@ const columns = [
                     </p>
                   </td>
                   <td data-label="Language" class="whitespace-nowrap px-3 py-2 align-top text-muted">
-                    {item.languages.join(', ')}
+                    {item.languages.length > 0 ? item.languages.join(', ') : '—'}
                   </td>
                   <td data-label="Rust alternative" class="px-3 py-2 align-top">
                     {item.alternativeNames.length > 0 ? (

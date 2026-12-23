@@ -1,0 +1,18 @@
+# Catalog entry for "Tor".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Tor
+description: The Tor anonymity network.
+category: networking
+languages:
+  - C
+status: partial
+alternatives:
+  - name: Arti
+    description: The Tor Project's Rust client for the network.
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Blog post
+    url: https://blog.torproject.org/announcing-arti/
+updatedAt: 2026-12-23

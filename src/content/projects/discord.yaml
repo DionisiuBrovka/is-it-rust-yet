@@ -1,0 +1,26 @@
+# Catalog entry for "Discord".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Discord
+description: Discord's chat and voice platform.
+category: infrastructure
+languages:
+  - Go
+  - Elixir
+status: partial
+alternatives:
+  - name: Read States
+    description: Storage for message read states.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+  - name: Rustler NIF
+    description: Operations on ordered guild-member sets.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Blog post
+    url: https://discord.com/blog/why-discord-is-switching-from-go-to-rust
+  - label: Blog post
+    url: https://discord.com/blog/using-rust-to-scale-elixir-for-11-million-concurrent-users
+updatedAt: 2026-12-23

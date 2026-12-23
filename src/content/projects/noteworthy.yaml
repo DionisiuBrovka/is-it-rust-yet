@@ -1,0 +1,18 @@
+# Catalog entry for "Noteworthy".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Noteworthy
+description: An open-source notes web application.
+category: web
+languages: []
+status: partial
+alternatives:
+  - name: Ink
+    description: The server-side part of the notes web app.
+    repository: https://github.com/RuanCampello/noteworthy
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/RuanCampello/noteworthy
+updatedAt: 2026-12-23

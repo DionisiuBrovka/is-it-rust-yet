@@ -1,0 +1,18 @@
+# Catalog entry for "Element Web".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Element Web
+description: The Matrix chat client built on Element.
+category: web
+languages:
+  - TypeScript
+status: in-progress
+alternatives:
+  - name: Matrix Rust SDK
+    description: A step-by-step migration of the web client components.
+    status: in-progress
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Blog post
+    url: https://element.io/blog/a-faster-rustier-element-web/
+updatedAt: 2026-12-23

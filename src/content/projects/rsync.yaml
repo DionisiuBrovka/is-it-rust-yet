@@ -1,0 +1,19 @@
+# Catalog entry for "rsync".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: rsync
+description: The fast incremental file synchronization tool.
+category: cli-tools
+languages:
+  - C
+status: partial
+alternatives:
+  - name: oferchen/rsync
+    description: File synchronization.
+    repository: https://github.com/oferchen/rsync
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/oferchen/rsync
+updatedAt: 2026-12-23

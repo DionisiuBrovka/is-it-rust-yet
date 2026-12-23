@@ -1,0 +1,19 @@
+# Catalog entry for "Git".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Git
+description: The distributed version-control system.
+category: development-tools
+languages:
+  - C
+status: partial
+alternatives:
+  - name: gitoxide
+    description: Libraries and utilities for working with Git repositories.
+    repository: https://github.com/GitoxideLabs/gitoxide
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/GitoxideLabs/gitoxide
+updatedAt: 2026-12-23

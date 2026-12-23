@@ -1,0 +1,18 @@
+# Catalog entry for "libbz2".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: libbz2
+description: The bzip2 compression library.
+category: libraries
+languages:
+  - C
+status: partial
+alternatives:
+  - name: libbz2-rs
+    description: An implementation of the bzip2 library.
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Reference
+    url: https://trifectatech.org/projects/bzip2-rs/
+updatedAt: 2026-12-23

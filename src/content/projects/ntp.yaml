@@ -1,0 +1,18 @@
+# Catalog entry for "NTP".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: NTP
+description: The Network Time Protocol and reference implementation.
+category: networking
+languages: []
+status: partial
+alternatives:
+  - name: ntpd-rs
+    description: A time-synchronization service.
+    repository: https://github.com/pendulum-project/ntpd-rs
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/pendulum-project/ntpd-rs
+updatedAt: 2026-12-23

@@ -1,0 +1,18 @@
+# Catalog entry for "teddit".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: teddit
+description: The privacy-first Reddit frontend.
+category: web
+languages: []
+status: not-yet
+alternatives:
+  - name: libreddit
+    description: An alternative interface for Reddit.
+    repository: https://github.com/libreddit/libreddit
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/libreddit/libreddit
+updatedAt: 2026-12-23

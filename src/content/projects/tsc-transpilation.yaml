@@ -1,0 +1,18 @@
+# Catalog entry for "tsc (transpilation)".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: tsc (transpilation)
+description: The TypeScript compiler's transpilation step.
+category: development-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: SWC
+    description: Transforming JavaScript and TypeScript without type-checking.
+    repository: https://github.com/swc-project/swc
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/swc-project/swc
+updatedAt: 2026-12-23

@@ -1,0 +1,18 @@
+# Catalog entry for "libc".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: libc
+description: The C standard library.
+category: operating-systems
+languages: []
+status: partial
+alternatives:
+  - name: relibc
+    description: The C standard library for Redox and Linux.
+    repository: https://github.com/redox-os/relibc
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/redox-os/relibc
+updatedAt: 2026-12-23

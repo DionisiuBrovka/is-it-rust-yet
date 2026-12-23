@@ -1,0 +1,18 @@
+# Catalog entry for "Dropbox".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Dropbox
+description: Dropbox's file hosting and sync service.
+category: infrastructure
+languages:
+  - Python
+status: partial
+alternatives:
+  - name: Nucleus
+    description: The file-sync engine inside the desktop client.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Reference
+    url: https://dropbox.tech/infrastructure/rewriting-the-heart-of-our-sync-engine
+updatedAt: 2026-12-23

@@ -1,0 +1,18 @@
+# Catalog entry for "Prettier".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Prettier
+description: The opinionated code formatter.
+category: development-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: dprint
+    description: Code formatting through plugins.
+    repository: https://github.com/dprint/dprint
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/dprint/dprint
+updatedAt: 2026-12-23

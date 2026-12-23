@@ -1,0 +1,26 @@
+# Catalog entry for "D-Bus".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: D-Bus
+description: The D-Bus message-bus system for desktops.
+category: system-utilities
+languages: []
+status: partial
+alternatives:
+  - name: busd
+    description: A D-Bus message broker implementation.
+    repository: https://github.com/z-galaxy/busd
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+  - name: zbus
+    description: A library for D-Bus messaging.
+    repository: https://github.com/z-galaxy/zbus
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/z-galaxy/busd
+  - label: Repository
+    url: https://github.com/z-galaxy/zbus
+updatedAt: 2026-12-23

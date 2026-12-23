@@ -1,0 +1,18 @@
+# Catalog entry for "httpie".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: httpie
+description: The HTTP client with a friendly interface.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: xh
+    description: An HTTP client for the terminal.
+    repository: https://github.com/ducaale/xh
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/ducaale/xh
+updatedAt: 2026-12-23

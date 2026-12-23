@@ -1,0 +1,18 @@
+# Catalog entry for "Black".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Black
+description: The uncompromising Python code formatter.
+category: development-tools
+languages:
+  - Python
+status: partial
+alternatives:
+  - name: Ruff Formatter
+    description: Black-style Python formatting.
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Blog post
+    url: https://astral.sh/blog/the-ruff-formatter
+updatedAt: 2026-12-23

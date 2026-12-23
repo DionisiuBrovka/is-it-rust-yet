@@ -1,0 +1,18 @@
+# Catalog entry for "Cave Story".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Cave Story
+description: Cave Story, the freeware platformer.
+category: games
+languages: []
+status: partial
+alternatives:
+  - name: doukutsu-rs
+    description: An implementation of the game engine.
+    repository: https://github.com/doukutsu-rs/doukutsu-rs/blob/master/README.md
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/doukutsu-rs/doukutsu-rs/blob/master/README.md
+updatedAt: 2026-12-23

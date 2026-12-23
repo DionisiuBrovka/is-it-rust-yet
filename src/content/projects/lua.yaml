@@ -1,0 +1,19 @@
+# Catalog entry for "Lua".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Lua
+description: The lightweight scripting language.
+category: other
+languages:
+  - C
+status: partial
+alternatives:
+  - name: rilua
+    description: A Lua interpreter.
+    repository: https://github.com/wowemulation-dev/rilua
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/wowemulation-dev/rilua
+updatedAt: 2026-12-23

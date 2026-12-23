@@ -1,0 +1,19 @@
+# Catalog entry for "Hammurabi".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Hammurabi
+description: The classic strategy game of resource management.
+category: games
+languages:
+  - BASIC
+status: partial
+alternatives:
+  - name: hammurabi
+    description: A text strategy game with a terminal interface.
+    repository: https://github.com/stjepangolemac/hammurabi
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/stjepangolemac/hammurabi
+updatedAt: 2026-12-23

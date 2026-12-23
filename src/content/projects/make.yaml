@@ -1,0 +1,18 @@
+# Catalog entry for "make".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: make
+description: The build tool driven by recipes.
+category: development-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: just
+    description: Running commands from a recipe file.
+    repository: https://github.com/casey/just
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/casey/just
+updatedAt: 2026-12-23

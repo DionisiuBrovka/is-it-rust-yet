@@ -1,0 +1,18 @@
+# Catalog entry for "ps".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: ps
+description: Report a snapshot of current processes.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: procs
+    description: Viewing processes.
+    repository: https://github.com/dalance/procs
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/dalance/procs
+updatedAt: 2026-12-23

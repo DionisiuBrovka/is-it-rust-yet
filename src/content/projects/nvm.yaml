@@ -1,0 +1,26 @@
+# Catalog entry for "nvm".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: nvm
+description: Manage multiple runtime versions.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: fnm
+    description: Managing Node.js versions.
+    repository: https://github.com/Schniz/fnm
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+  - name: mise
+    description: Managing development tool versions.
+    repository: https://github.com/jdx/mise
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/Schniz/fnm
+  - label: Repository
+    url: https://github.com/jdx/mise
+updatedAt: 2026-12-23

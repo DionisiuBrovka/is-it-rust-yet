@@ -1,0 +1,18 @@
+# Catalog entry for "Figma".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Figma
+description: The collaborative interface design tool.
+category: web
+languages:
+  - TypeScript
+status: partial
+alternatives:
+  - name: Multiplayer server
+    description: The multiplayer editing server.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Blog post
+    url: https://www.figma.com/blog/rust-in-production-at-figma/
+updatedAt: 2026-12-23

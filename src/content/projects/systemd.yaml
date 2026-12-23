@@ -1,0 +1,19 @@
+# Catalog entry for "systemd".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: systemd
+description: The system and service manager for Linux.
+category: system-utilities
+languages:
+  - C
+status: partial
+alternatives:
+  - name: rustysd
+    description: A service manager with partial unit-file compatibility.
+    repository: https://github.com/KillingSpark/rustysd
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/KillingSpark/rustysd
+updatedAt: 2026-12-23

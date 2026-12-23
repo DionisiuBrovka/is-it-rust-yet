@@ -1,0 +1,18 @@
+# Catalog entry for "strings".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: strings
+description: Find printable strings in binary files.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: stringsext
+    description: Extracting strings from binary files.
+    repository: https://github.com/getreu/stringsext
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/getreu/stringsext
+updatedAt: 2026-12-23

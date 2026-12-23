@@ -1,0 +1,18 @@
+# Catalog entry for "Node.js".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Node.js
+description: The JavaScript runtime built on V8.
+category: other
+languages: []
+status: not-yet
+alternatives:
+  - name: Deno
+    description: A JavaScript and TypeScript runtime with the V8 engine.
+    repository: https://github.com/denoland/deno
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/denoland/deno
+updatedAt: 2026-12-23

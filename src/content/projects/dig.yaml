@@ -1,0 +1,18 @@
+# Catalog entry for "dig".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: dig
+description: The DNS lookup utility.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: dog
+    description: DNS queries.
+    repository: https://github.com/ogham/dog
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/ogham/dog
+updatedAt: 2026-12-23

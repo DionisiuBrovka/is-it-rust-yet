@@ -1,0 +1,18 @@
+# Catalog entry for "codemod".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: codemod
+description: The codemod tool for automated code edits.
+category: development-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: fastmod
+    description: Mass-updating source code.
+    repository: https://github.com/facebookincubator/fastmod
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/facebookincubator/fastmod
+updatedAt: 2026-12-23

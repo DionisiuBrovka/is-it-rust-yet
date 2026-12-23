@@ -1,0 +1,40 @@
+# Catalog entry for "Cloudflare".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Cloudflare
+description: Cloudflare's edge platform and network services.
+category: networking
+languages:
+  - C
+  - Lua
+status: partial
+alternatives:
+  - name: LOL HTML
+    description: Streaming HTML processing built on LazyHTML ideas.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+  - name: Pingora
+    description: An NGINX-based proxy connecting Cloudflare to origin servers.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+  - name: ROFL
+    description: An NGINX module for on-the-fly HTML transformation.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+  - name: WAF rules engine
+    description: The execution engine for web-application-firewall rules.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Blog post
+    url: https://blog.cloudflare.com/html-parsing-2/
+  - label: Blog post
+    url: https://blog.cloudflare.com/how-we-built-pingora-the-proxy-that-connects-cloudflare-to-the-internet/
+  - label: Blog post
+    url: https://blog.cloudflare.com/rust-nginx-module/
+  - label: Blog post
+    url: https://blog.cloudflare.com/new-cloudflare-waf/
+updatedAt: 2026-12-23

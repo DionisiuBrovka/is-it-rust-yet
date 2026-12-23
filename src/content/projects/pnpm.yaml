@@ -1,0 +1,18 @@
+# Catalog entry for "pnpm".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: pnpm
+description: A fast, disk-space-efficient JavaScript package manager.
+category: development-tools
+languages:
+  - TypeScript
+status: rewritten
+alternatives:
+  - name: pnpm 12
+    description: A JavaScript package manager.
+    status: rewritten
+    implementationType: official
+    compatibility: drop-in
+sources:
+  - label: Blog post
+    url: https://pnpm.io/blog/releases/12.0
+updatedAt: 2026-12-23

@@ -1,0 +1,19 @@
+# Catalog entry for "Wayland".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Wayland
+description: The display server protocol for Linux.
+category: desktop-applications
+languages:
+  - C
+status: partial
+alternatives:
+  - name: wayland-rs
+    description: Client and server libraries for the protocol.
+    repository: https://github.com/Smithay/wayland-rs
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/Smithay/wayland-rs
+updatedAt: 2026-12-23

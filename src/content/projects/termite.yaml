@@ -1,0 +1,26 @@
+# Catalog entry for "termite".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: termite
+description: The VTE-based terminal emulator.
+category: desktop-applications
+languages: []
+status: not-yet
+alternatives:
+  - name: Alacritty
+    description: A GPU-accelerated terminal emulator.
+    repository: https://github.com/alacritty/alacritty
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+  - name: WezTerm
+    description: A terminal with a built-in multiplexer.
+    repository: https://github.com/wezterm/wezterm
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/alacritty/alacritty
+  - label: Repository
+    url: https://github.com/wezterm/wezterm
+updatedAt: 2026-12-23

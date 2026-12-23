@@ -1,0 +1,18 @@
+# Catalog entry for "Buck".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Buck
+description: Meta's open-source build system for large codebases.
+category: development-tools
+languages:
+  - Java
+status: rewritten
+alternatives:
+  - name: Buck2
+    description: Meta's second-generation build system.
+    status: rewritten
+    implementationType: official
+    compatibility: high
+sources:
+  - label: Reference
+    url: https://engineering.fb.com/2023/04/06/open-source/buck2-open-source-large-scale-build-system/
+updatedAt: 2026-12-23

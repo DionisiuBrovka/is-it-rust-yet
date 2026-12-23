@@ -1,0 +1,18 @@
+# Catalog entry for "Flake8".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Flake8
+description: The Python style and linting checker.
+category: development-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: Ruff
+    description: Static analysis for Python.
+    repository: https://github.com/astral-sh/ruff
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/astral-sh/ruff
+updatedAt: 2026-12-23

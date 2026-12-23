@@ -46,12 +46,18 @@ describe('projectSchema', () => {
   it.each([
     ['unknown status', { status: 'maybe' }],
     ['unknown category', { category: 'kitchen-sink' }],
-    ['empty languages', { languages: [] }],
     ['invalid website url', { website: 'not a url' }],
     ['invalid repository url', { repository: 'example' }],
   ])('rejects %s', (_label, overrides) => {
     const result = projectSchema.safeParse({ ...minimal, ...overrides });
     expect(result.success).toBe(false);
+  });
+
+  it('defaults languages to an empty list', () => {
+    const result = projectSchema.safeParse({ ...minimal, languages: undefined });
+    expect(result.success).toBe(true);
+    if (!result.success) return;
+    expect(result.data.languages).toEqual([]);
   });
 
   it('validates alternatives', () => {

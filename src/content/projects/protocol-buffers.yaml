@@ -1,0 +1,18 @@
+# Catalog entry for "Protocol Buffers".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Protocol Buffers
+description: Google's language-neutral serialization format.
+category: libraries
+languages: []
+status: partial
+alternatives:
+  - name: prost
+    description: Protobuf serialization.
+    repository: https://github.com/tokio-rs/prost/blob/master/README.md
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/tokio-rs/prost/blob/master/README.md
+updatedAt: 2026-12-23

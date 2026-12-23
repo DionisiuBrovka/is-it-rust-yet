@@ -1,0 +1,18 @@
+# Catalog entry for "Super Mario 64".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Super Mario 64
+description: The landmark 3D platformer.
+category: games
+languages: []
+status: in-progress
+alternatives:
+  - name: sm64-rs
+    description: An early implementation of the game logic.
+    repository: https://github.com/olukowski/sm64-rs
+    status: in-progress
+    implementationType: independent
+    compatibility: low
+sources:
+  - label: Repository
+    url: https://github.com/olukowski/sm64-rs
+updatedAt: 2026-12-23

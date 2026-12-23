@@ -1,0 +1,18 @@
+# Catalog entry for "jq".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: jq
+description: The lightweight JSON processor.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: jql
+    description: Queries over JSON data.
+    repository: https://github.com/yamafaktory/jql
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/yamafaktory/jql
+updatedAt: 2026-12-23

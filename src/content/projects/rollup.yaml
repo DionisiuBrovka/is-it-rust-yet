@@ -1,0 +1,19 @@
+# Catalog entry for "Rollup".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Rollup
+description: The JavaScript module bundler.
+category: development-tools
+languages:
+  - TypeScript
+status: partial
+alternatives:
+  - name: Rolldown
+    description: A bundler compatible with Rollup interfaces.
+    repository: https://github.com/rolldown/rolldown
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/rolldown/rolldown
+updatedAt: 2026-12-23

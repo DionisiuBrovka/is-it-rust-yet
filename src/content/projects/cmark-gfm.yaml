@@ -1,0 +1,19 @@
+# Catalog entry for "cmark-gfm".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: cmark-gfm
+description: The C reference implementation of GitHub-flavored Markdown.
+category: libraries
+languages:
+  - C
+status: partial
+alternatives:
+  - name: Comrak
+    description: A Markdown parser with GitHub extensions.
+    repository: https://github.com/kivikakk/comrak
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/kivikakk/comrak
+updatedAt: 2026-12-23

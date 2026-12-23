@@ -1,0 +1,18 @@
+# Catalog entry for "librsvg".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: librsvg
+description: The GNOME library for rendering SVG images.
+category: multimedia
+languages:
+  - C
+status: partial
+alternatives:
+  - name: librsvg
+    description: The SVG rendering internals ported to Rust.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Reference
+    url: https://gnome.pages.gitlab.gnome.org/librsvg/devel-docs/architecture.html
+updatedAt: 2026-12-23

@@ -1,0 +1,18 @@
+# Catalog entry for "Pydantic".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Pydantic
+description: The Python data-validation library.
+category: libraries
+languages:
+  - Python
+status: partial
+alternatives:
+  - name: pydantic-core
+    description: The data-validation core of Pydantic 2.
+    status: rewritten
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Reference
+    url: https://pydantic.dev/docs/validation/dev/get-started/
+updatedAt: 2026-12-23

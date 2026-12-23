@@ -1,0 +1,19 @@
+# Catalog entry for "Jinja2".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Jinja2
+description: The templating engine for Python.
+category: libraries
+languages:
+  - Python
+status: partial
+alternatives:
+  - name: jinja
+    description: Jinja2 template processing.
+    repository: https://github.com/rsyi/jinja
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/rsyi/jinja
+updatedAt: 2026-12-23

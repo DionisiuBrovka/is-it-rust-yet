@@ -1,0 +1,19 @@
+# Catalog entry for "Ignis".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Ignis
+description: A desktop framework for building UIs in Python.
+category: desktop-applications
+languages:
+  - Python
+status: in-progress
+alternatives:
+  - name: rust-rewrite
+    description: Porting the desktop widget framework to Rust.
+    repository: https://github.com/ignis-sh/ignis/blob/main/README.md
+    status: in-progress
+    implementationType: migration
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/ignis-sh/ignis/blob/main/README.md
+updatedAt: 2026-12-23

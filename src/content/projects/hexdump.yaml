@@ -1,0 +1,18 @@
+# Catalog entry for "hexdump".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: hexdump
+description: Display file contents in hexadecimal.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: hexyl
+    description: Hexadecimal file viewing.
+    repository: https://github.com/sharkdp/hexyl
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/sharkdp/hexyl
+updatedAt: 2026-12-23

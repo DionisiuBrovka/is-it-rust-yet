@@ -1,0 +1,18 @@
+# Catalog entry for "sudo / su".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: sudo / su
+description: The Unix tools for running commands as another user.
+category: system-utilities
+languages:
+  - C
+status: partial
+alternatives:
+  - name: sudo-rs
+    description: Running commands as another user.
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Reference
+    url: https://trifectatech.org/projects/sudo-rs/
+updatedAt: 2026-12-23

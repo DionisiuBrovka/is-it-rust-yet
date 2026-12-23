@@ -1,0 +1,18 @@
+# Catalog entry for "tldr".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: tldr
+description: The tldr simplified-man-pages project.
+category: cli-tools
+languages: []
+status: partial
+alternatives:
+  - name: tealdeer
+    description: A tldr pages client.
+    repository: https://github.com/tealdeer-rs/tealdeer
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/tealdeer-rs/tealdeer
+updatedAt: 2026-12-23

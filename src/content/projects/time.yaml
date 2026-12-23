@@ -1,0 +1,18 @@
+# Catalog entry for "time".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: time
+description: Time a simple command.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: hyperfine
+    description: Comparing command runtimes.
+    repository: https://github.com/sharkdp/hyperfine
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/sharkdp/hyperfine
+updatedAt: 2026-12-23

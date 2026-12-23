@@ -1,0 +1,19 @@
+# Catalog entry for "Snappy".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Snappy
+description: The fast compression format from Google.
+category: libraries
+languages:
+  - C++
+status: partial
+alternatives:
+  - name: snap
+    description: A Snappy compression codec.
+    repository: https://github.com/burntsushi/rust-snappy
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/burntsushi/rust-snappy
+updatedAt: 2026-12-23

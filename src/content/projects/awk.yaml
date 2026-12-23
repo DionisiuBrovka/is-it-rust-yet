@@ -1,0 +1,18 @@
+# Catalog entry for "awk".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: awk
+description: The domain-specific text-processing language and tool.
+category: cli-tools
+languages: []
+status: partial
+alternatives:
+  - name: frawk
+    description: AWK-style text processing.
+    repository: https://github.com/ezrosent/frawk
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/ezrosent/frawk
+updatedAt: 2026-12-23

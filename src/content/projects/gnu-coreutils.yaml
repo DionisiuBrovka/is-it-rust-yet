@@ -1,0 +1,18 @@
+# Catalog entry for "GNU coreutils".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: GNU coreutils
+description: The basic file, shell and text manipulation utilities.
+category: cli-tools
+languages: []
+status: partial
+alternatives:
+  - name: uutils coreutils
+    description: The base Unix utilities reimplemented.
+    repository: https://github.com/uutils/coreutils
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/uutils/coreutils
+updatedAt: 2026-12-23

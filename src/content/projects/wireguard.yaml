@@ -1,0 +1,19 @@
+# Catalog entry for "WireGuard".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: WireGuard
+description: The fast, modern VPN protocol.
+category: networking
+languages:
+  - C
+status: partial
+alternatives:
+  - name: BoringTun
+    description: A userspace implementation of the protocol.
+    repository: https://github.com/cloudflare/boringtun
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/cloudflare/boringtun
+updatedAt: 2026-12-23

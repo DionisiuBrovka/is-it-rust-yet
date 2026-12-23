@@ -1,0 +1,19 @@
+# Catalog entry for "HyFetch".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: HyFetch
+description: A system-information tool that prints distro and hardware details.
+category: cli-tools
+languages:
+  - Python
+status: rewritten
+alternatives:
+  - name: HyFetch 2
+    description: A utility that prints system information.
+    repository: https://github.com/hykilpikonna/hyfetch/blob/master/README.md
+    status: rewritten
+    implementationType: official
+    compatibility: drop-in
+sources:
+  - label: Repository
+    url: https://github.com/hykilpikonna/hyfetch/blob/master/README.md
+updatedAt: 2026-12-23

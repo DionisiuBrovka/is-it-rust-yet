@@ -1,0 +1,18 @@
+# Catalog entry for "ECMAScript".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: ECMAScript
+description: The standard underlying JavaScript.
+category: other
+languages: []
+status: partial
+alternatives:
+  - name: Boa
+    description: An embeddable JavaScript engine.
+    repository: https://github.com/boa-dev/boa
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/boa-dev/boa
+updatedAt: 2026-12-23

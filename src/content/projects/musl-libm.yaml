@@ -1,0 +1,19 @@
+# Catalog entry for "musl libm".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: musl libm
+description: The math functions from the musl C library.
+category: libraries
+languages:
+  - C
+status: partial
+alternatives:
+  - name: libm
+    description: A port of the math functions.
+    repository: https://github.com/rust-lang/libm
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/rust-lang/libm
+updatedAt: 2026-12-23

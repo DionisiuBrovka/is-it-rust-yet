@@ -1,0 +1,19 @@
+# Catalog entry for "zlib".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: zlib
+description: The compression library behind DEFLATE.
+category: libraries
+languages:
+  - C
+status: partial
+alternatives:
+  - name: zlib-rs
+    description: Compression and decompression.
+    repository: https://github.com/trifectatechfoundation/zlib-rs
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/trifectatechfoundation/zlib-rs
+updatedAt: 2026-12-23

@@ -1,0 +1,18 @@
+# Catalog entry for "Spaceship".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Spaceship
+description: The minimal, flexible prompt for any shell.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: starship
+    description: A customizable terminal prompt.
+    repository: https://github.com/starship/starship
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/starship/starship
+updatedAt: 2026-12-23

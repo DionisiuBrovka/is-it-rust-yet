@@ -1,0 +1,18 @@
+# Catalog entry for "autojump / z".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: autojump / z
+description: The fast directory jumper (autojump/z).
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: zoxide
+    description: Jumping between frequently used directories.
+    repository: https://github.com/ajeetdsouza/zoxide
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/ajeetdsouza/zoxide
+updatedAt: 2026-12-23

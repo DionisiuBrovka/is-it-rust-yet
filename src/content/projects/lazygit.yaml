@@ -1,0 +1,18 @@
+# Catalog entry for "lazygit".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: lazygit
+description: A terminal UI for Git.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: gitui
+    description: A terminal interface for Git.
+    repository: https://github.com/gitui-org/gitui
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/gitui-org/gitui
+updatedAt: 2026-12-23

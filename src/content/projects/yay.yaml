@@ -1,0 +1,18 @@
+# Catalog entry for "yay".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: yay
+description: The Arch User Repository helper.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: paru
+    description: An AUR helper.
+    repository: https://github.com/Morganamilo/paru
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/Morganamilo/paru
+updatedAt: 2026-12-23

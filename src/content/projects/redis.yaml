@@ -1,0 +1,19 @@
+# Catalog entry for "Redis".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Redis
+description: The in-memory data store.
+category: databases
+languages:
+  - C
+status: partial
+alternatives:
+  - name: rudis
+    description: Part of the Redis protocol and commands.
+    repository: https://github.com/lorenzoc25/rudis
+    status: in-progress
+    implementationType: independent
+    compatibility: partial
+sources:
+  - label: Repository
+    url: https://github.com/lorenzoc25/rudis
+updatedAt: 2026-12-23

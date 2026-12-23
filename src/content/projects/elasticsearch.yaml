@@ -1,0 +1,18 @@
+# Catalog entry for "Elasticsearch".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Elasticsearch
+description: The distributed search and analytics engine.
+category: infrastructure
+languages: []
+status: not-yet
+alternatives:
+  - name: Quickwit
+    description: Indexing and searching event logs.
+    repository: https://github.com/quickwit-oss/quickwit
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/quickwit-oss/quickwit
+updatedAt: 2026-12-23

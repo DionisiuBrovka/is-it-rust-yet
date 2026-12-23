@@ -1,0 +1,18 @@
+# Catalog entry for "Midnight Commander".
+# Generated from rust-catalog.csv (user-provided data, 2026-12-23). Edit by hand; keep sources citable.
+name: Midnight Commander
+description: The text-mode file manager.
+category: cli-tools
+languages: []
+status: not-yet
+alternatives:
+  - name: broot
+    description: Navigating the directory tree.
+    repository: https://github.com/Canop/broot
+    status: rewritten
+    implementationType: independent
+    compatibility: high
+sources:
+  - label: Repository
+    url: https://github.com/Canop/broot
+updatedAt: 2026-12-23

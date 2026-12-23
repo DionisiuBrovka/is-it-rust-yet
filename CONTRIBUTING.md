@@ -57,7 +57,7 @@ Rules:
 | `name`         | yes      | string                  | Display name of the original project.                    |
 | `description`  | yes      | string                  | One or two sentences about the original project.         |
 | `category`     | yes      | enum                    | One of the 15 categories listed below.                   |
-| `languages`    | yes      | string[] (min 1)        | Original languages, e.g. `[C, C++]`.                     |
+| `languages`    | no       | string[] (default `[]`) | Original languages, e.g. `[C, C++]`. Empty when unknown. |
 | `website`      | no       | URL                     | Project homepage.                                        |
 | `repository`   | no       | URL                     | Source repository.                                       |
 | `license`      | no       | string                  | e.g. `MIT`, `Apache-2.0`, `GPL-2.0-only`.                |
