@@ -1,0 +1,488 @@
+---
+import type { CatalogFacets, CatalogItem } from '../lib/catalog';
+import { sortItems } from '../lib/catalog';
+import { STATUS_ORDER } from '../lib/constants';
+import { formatStars } from '../lib/format';
+import { withBase } from '../lib/urls';
+import Icon from './Icon.astro';
+import SortIcons from './SortIcons.astro';
+import StatusBadge from './StatusBadge.astro';
+import EmptyCatalog from './EmptyCatalog.astro';
+import NoResults from './NoResults.astro';
+
+interface Props {
+  items: CatalogItem[];
+  facets: CatalogFacets;
+}
+
+const { items, facets } = Astro.props;
+const ordered = sortItems(items);
+const total = items.length;
+
+/** Sortable columns, mapped to their data-sort keys. */
+const columns = [
+  { key: 'name', label: 'Original' },
+  { key: 'language', label: 'Language' },
+  { key: 'category', label: 'Category' },
+  { key: 'status', label: 'Status' },
+  { key: 'stars', label: 'Stars' },
+] as const;
+---
+
+<section
+  aria-label="Project catalog"
+  class="mx-auto max-w-6xl px-4 pb-16 sm:px-6"
+  data-catalog
+  data-total={total}
+>
+  {
+    total > 0 ? (
+      <>
+        <div data-toolbar class="flex flex-wrap items-center gap-2">
+          <div class="relative min-w-52 flex-1">
+            <Icon
+              name="search"
+              size={14}
+              class="pointer-events-none absolute left-2.5 top-1/2 -translate-y-1/2 text-faint"
+            />
+            <input
+              id="catalog-search"
+              data-search-input
+              type="search"
+              placeholder="Search projects, alternatives, tags…"
+              aria-label="Search projects"
+              autocomplete="off"
+              spellcheck="false"
+              class="field w-full pl-8 pr-9 placeholder:text-faint"
+            />
+            <kbd class="kbd absolute right-2.5 top-1/2 hidden -translate-y-1/2 sm:block" aria-hidden="true"
+              >/</kbd
+            >
+          </div>
+
+          <div class="flex" role="group" aria-label="View mode">
+            <button
+              type="button"
+              data-view-button="table"
+              aria-pressed="true"
+              class="view-btn rounded-l-[3px]"
+              title="Table view"
+            >
+              <Icon name="list" size={14} />
+              <span class="sr-only">Table view</span>
+            </button>
+            <button
+              type="button"
+              data-view-button="cards"
+              aria-pressed="false"
+              class="view-btn rounded-r-[3px]"
+              title="Card view"
+            >
+              <Icon name="grid" size={14} />
+              <span class="sr-only">Card view</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-2 flex flex-wrap items-center gap-2">
+          <label class="flex items-center gap-1.5 text-xs text-faint">
+            Category
+            <select data-filter-category aria-label="Filter by category" class="field">
+              <option value="">All</option>
+              {facets.categories.map((facet) => <option value={facet.value}>{facet.label}</option>)}
+            </select>
+          </label>
+
+          <label class="flex items-center gap-1.5 text-xs text-faint">
+            Status
+            <select data-filter-status aria-label="Filter by status" class="field">
+              <option value="">All</option>
+              {facets.statuses.map((facet) => <option value={facet.value}>{facet.label}</option>)}
+            </select>
+          </label>
+
+          <label class="flex items-center gap-1.5 text-xs text-faint">
+            Language
+            <select data-filter-language aria-label="Filter by language" class="field">
+              <option value="">All</option>
+              {facets.languages.map((language) => <option value={language}>{language}</option>)}
+            </select>
+          </label>
+
+          <label class="flex items-center gap-1.5 text-xs text-faint">
+            Sort
+            <select data-sort-select aria-label="Sort by" class="field">
+              {
+                columns.map((column) => (
+                  <option value={column.key}>
+                    {column.label === 'Stars' ? 'GitHub Stars' : column.label}
+                  </option>
+                ))
+              }
+            </select>
+          </label>
+
+          <button
+            type="button"
+            data-sort-dir
+            data-dir="asc"
+            class="btn btn-ghost px-1.5"
+            aria-label="Sort direction: ascending"
+            title="Toggle sort direction"
+          >
+            <Icon name="sort-asc" size={14} class="dir-icon dir-asc" />
+            <Icon name="sort-desc" size={14} class="dir-icon dir-desc" />
+          </button>
+
+          <button type="button" data-reset hidden class="btn btn-ghost ml-auto text-xs">
+            <Icon name="x" size={12} /> reset filters
+          </button>
+        </div>
+
+        <p
+          data-count-label
+          role="status"
+          aria-live="polite"
+          class="mt-3 text-xs tabular-nums text-faint"
+        >
+          {total} {total === 1 ? 'project' : 'projects'} tracked
+        </p>
+
+        <div data-view-panel="table" class="card mt-3 overflow-hidden">
+          <table data-table class="w-full border-collapse text-sm">
+            <thead>
+              <tr class="border-b border-line text-left align-middle">
+                <th
+                  scope="col"
+                  aria-sort="ascending"
+                  class="whitespace-nowrap px-3 py-2 text-xs font-normal uppercase tracking-wider text-faint"
+                >
+                  <button type="button" data-sort="name" data-dir="asc" class="th-sort">
+                    Original
+                    <SortIcons />
+                  </button>
+                </th>
+                <th
+                  scope="col"
+                  class="whitespace-nowrap px-3 py-2 text-xs font-normal uppercase tracking-wider text-faint"
+                >
+                  <button type="button" data-sort="language" class="th-sort">
+                    Language
+                    <SortIcons />
+                  </button>
+                </th>
+                <th
+                  scope="col"
+                  class="whitespace-nowrap px-3 py-2 text-xs font-normal uppercase tracking-wider text-faint"
+                >
+                  Rust alternative
+                </th>
+                <th
+                  scope="col"
+                  class="whitespace-nowrap px-3 py-2 text-xs font-normal uppercase tracking-wider text-faint"
+                >
+                  <button type="button" data-sort="category" class="th-sort">
+                    Category
+                    <SortIcons />
+                  </button>
+                </th>
+                <th
+                  scope="col"
+                  class="whitespace-nowrap px-3 py-2 text-xs font-normal uppercase tracking-wider text-faint"
+                >
+                  <button type="button" data-sort="status" class="th-sort">
+                    Status
+                    <SortIcons />
+                  </button>
+                </th>
+                <th
+                  scope="col"
+                  class="whitespace-nowrap px-3 py-2 text-right text-xs font-normal uppercase tracking-wider text-faint"
+                >
+                  <button type="button" data-sort="stars" class="th-sort">
+                    <span class="sr-only">GitHub </span>Stars
+                    <SortIcons />
+                  </button>
+                </th>
+                <th
+                  scope="col"
+                  class="whitespace-nowrap px-3 py-2 text-xs font-normal uppercase tracking-wider text-faint"
+                >
+                  <span class="sr-only">Links</span>
+                  <span aria-hidden="true" class="normal-case">↗</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {ordered.map((item) => (
+                <tr
+                  data-item
+                  data-id={item.id}
+                  data-name={item.name}
+                  data-category={item.category}
+                  data-status={item.status}
+                  data-status-order={STATUS_ORDER.indexOf(item.status)}
+                  data-languages={item.languages.join(', ')}
+                  data-stars={item.stars ?? ''}
+                  data-search={item.searchText}
+                  class="catalog-row transition-colors hover:bg-raised"
+                >
+                  <td data-label="Original" class="max-w-72 px-3 py-2 align-top">
+                    <a
+                      href={withBase(item.url)}
+                      class="font-medium text-ink transition-colors hover:text-accent"
+                    >
+                      {item.name}
+                    </a>
+                    <p class="mt-0.5 line-clamp-1 text-xs text-faint" title={item.description}>
+                      {item.description}
+                    </p>
+                  </td>
+                  <td data-label="Language" class="whitespace-nowrap px-3 py-2 align-top text-muted">
+                    {item.languages.join(', ')}
+                  </td>
+                  <td data-label="Rust alternative" class="px-3 py-2 align-top">
+                    {item.alternativeNames.length > 0 ? (
+                      <span class="text-muted">
+                        {item.alternativeNames.at(0)}
+                        {item.alternativeNames.length > 1 && (
+                          <span class="text-faint"> +{item.alternativeNames.length - 1}</span>
+                        )}
+                      </span>
+                    ) : (
+                      <span class="text-faint">—</span>
+                    )}
+                  </td>
+                  <td data-label="Category" class="whitespace-nowrap px-3 py-2 align-top">
+                    <span class="chip">{item.categoryLabel}</span>
+                  </td>
+                  <td data-label="Status" class="whitespace-nowrap px-3 py-2 align-top">
+                    <StatusBadge status={item.status} />
+                  </td>
+                  <td
+                    data-label="GitHub Stars"
+                    class="whitespace-nowrap px-3 py-2 text-right align-top tabular-nums text-muted"
+                  >
+                    {formatStars(item.stars)}
+                  </td>
+                  <td data-label="Links" class="whitespace-nowrap px-3 py-2 align-top">
+                    <span class="flex gap-2">
+                      {item.repository && (
+                        <a
+                          href={item.repository}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="text-faint transition-colors hover:text-accent"
+                          aria-label={`${item.name} repository (opens in a new tab)`}
+                          title="Repository"
+                        >
+                          <Icon name="github" size={14} />
+                        </a>
+                      )}
+                      {item.website && (
+                        <a
+                          href={item.website}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="text-faint transition-colors hover:text-accent"
+                          aria-label={`${item.name} website (opens in a new tab)`}
+                          title="Website"
+                        >
+                          <Icon name="external" size={14} />
+                        </a>
+                      )}
+                      {!item.repository && !item.website && <span class="text-faint">—</span>}
+                    </span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <div
+          data-view-panel="cards"
+          hidden
+          class="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3"
+        >
+          {ordered.map((item) => (
+            <article
+              data-item
+              data-id={item.id}
+              data-name={item.name}
+              data-category={item.category}
+              data-status={item.status}
+              data-status-order={STATUS_ORDER.indexOf(item.status)}
+              data-languages={item.languages.join(', ')}
+              data-stars={item.stars ?? ''}
+              data-search={item.searchText}
+              class="card flex flex-col gap-2 p-4 transition-colors hover:border-line-strong"
+            >
+              <div class="flex items-start justify-between gap-2">
+                <a
+                  href={withBase(item.url)}
+                  class="font-bold text-ink transition-colors hover:text-accent"
+                >
+                  {item.name}
+                </a>
+                <StatusBadge status={item.status} />
+              </div>
+              <p class="line-clamp-2 text-sm leading-relaxed text-muted">
+                {item.description}
+              </p>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="chip">{item.categoryLabel}</span>
+                {item.languages.map((language) => <span class="chip">{language}</span>)}
+              </div>
+              {item.alternativeNames.length > 0 && (
+                <p class="text-xs text-faint">
+                  <span class="uppercase tracking-wider">Rust:</span> {item.alternativeNames.join(', ')}
+                </p>
+              )}
+              <div class="mt-auto flex items-center justify-between gap-2 border-t border-line pt-2 text-xs text-faint">
+                <span class="inline-flex items-center gap-1 tabular-nums">
+                  <Icon name="star" size={12} /> {formatStars(item.stars)}
+                </span>
+                <span class="flex gap-2">
+                  {item.repository && (
+                    <a
+                      href={item.repository}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="transition-colors hover:text-accent"
+                      aria-label={`${item.name} repository (opens in a new tab)`}
+                      title="Repository"
+                    >
+                      <Icon name="github" size={14} />
+                    </a>
+                  )}
+                  {item.website && (
+                    <a
+                      href={item.website}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="transition-colors hover:text-accent"
+                      aria-label={`${item.name} website (opens in a new tab)`}
+                      title="Website"
+                    >
+                      <Icon name="external" size={14} />
+                    </a>
+                  )}
+                </span>
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <div class="mt-3">
+          <NoResults />
+        </div>
+      </>
+    ) : (
+      <div class="mt-2">
+        <EmptyCatalog />
+      </div>
+    )
+  }
+</section>
+
+<script>
+  import '../scripts/catalog.ts';
+</script>
+
+<style>
+  /* Sortable column headers */
+  .th-sort {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    color: inherit;
+    font: inherit;
+    text-transform: inherit;
+    letter-spacing: inherit;
+    cursor: pointer;
+    transition: color 0.15s ease;
+  }
+
+  .th-sort:hover {
+    color: var(--accent);
+  }
+
+  /* Sort direction toggle (icon rules live in global.css) */
+
+  /* View toggle */
+  .view-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.45rem 0.55rem;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--muted);
+    cursor: pointer;
+    transition:
+      color 0.15s ease,
+      background-color 0.15s ease;
+  }
+
+  .view-btn + .view-btn {
+    border-left: 0;
+  }
+
+  .view-btn:hover {
+    color: var(--accent);
+  }
+
+  .view-btn[aria-pressed='true'] {
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+
+  /* Rows */
+  [data-table] tbody tr {
+    border-bottom: 1px solid var(--line);
+  }
+
+  [data-table] tbody tr:last-child {
+    border-bottom: 0;
+  }
+
+  /* Mobile: stack rows into labelled blocks */
+  @media (max-width: 767.98px) {
+    [data-table] thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+
+    [data-table] tbody,
+    [data-table] tr,
+    [data-table] td {
+      display: block;
+      width: 100%;
+    }
+
+    [data-table] tr {
+      padding: 0.65rem 0;
+    }
+
+    [data-table] td {
+      display: grid;
+      grid-template-columns: 8rem 1fr;
+      gap: 0.5rem;
+      padding: 0.15rem 0.75rem;
+      border: 0;
+    }
+
+    [data-table] td::before {
+      content: attr(data-label);
+      padding-top: 0.1rem;
+      color: var(--faint);
+      font-size: 0.68rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+  }
+</style>

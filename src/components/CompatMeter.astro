@@ -1,0 +1,22 @@
+---
+import type { Compatibility } from '../lib/schema';
+import { COMPATIBILITY_LABELS, COMPATIBILITY_ORDER } from '../lib/constants';
+
+interface Props {
+  level: Compatibility;
+}
+
+const { level } = Astro.props;
+const filled = COMPATIBILITY_ORDER.indexOf(level) + 1;
+---
+
+<span
+  class="inline-flex items-center gap-1.5"
+  title={`Compatibility with the original: ${COMPATIBILITY_LABELS[level]} (${filled}/5)`}
+>
+  <span class="tracking-tight" aria-hidden="true">
+    <span class="text-accent">{'▮'.repeat(filled)}</span>
+    <span class="text-faint">{'▯'.repeat(5 - filled)}</span>
+  </span>
+  <span class="text-muted">{COMPATIBILITY_LABELS[level]}</span>
+</span>

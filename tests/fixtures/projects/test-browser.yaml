@@ -1,0 +1,16 @@
+# TEST FIXTURE — synthetic data. Loaded only when IRY_FIXTURES=1.
+name: Test Browser
+description: A fictional web browser whose rendering engine is partially written in Rust.
+category: browsers
+languages:
+  - C++
+repository: https://github.com/example/testbrowser
+status: partial
+alternatives: []
+tags:
+  - fixture
+  - browser
+sources:
+  - label: Test Browser engine notes
+    url: https://example.org/testbrowser/engine
+updatedAt: 2026-10-15

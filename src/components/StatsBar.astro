@@ -1,0 +1,88 @@
+---
+import type { CatalogStats } from '../lib/stats';
+import { STATUS_COLOR_VAR } from '../lib/constants';
+
+interface Props {
+  stats: CatalogStats;
+}
+
+const { stats } = Astro.props;
+
+const cells = [
+  { label: 'Total projects', value: stats.total, color: 'var(--ink)' },
+  { label: 'Rewritten', value: stats.rewritten, color: STATUS_COLOR_VAR.rewritten },
+  { label: 'In progress', value: stats.inProgress, color: STATUS_COLOR_VAR['in-progress'] },
+  { label: 'Partial', value: stats.partial, color: STATUS_COLOR_VAR.partial },
+  { label: 'Not yet', value: stats.notYet, color: STATUS_COLOR_VAR['not-yet'] },
+];
+
+if (stats.abandoned > 0) {
+  cells.push({ label: 'Abandoned', value: stats.abandoned, color: STATUS_COLOR_VAR.abandoned });
+}
+
+const segments = [
+  { label: 'Rewritten', count: stats.rewritten, color: STATUS_COLOR_VAR.rewritten },
+  { label: 'In progress', count: stats.inProgress, color: STATUS_COLOR_VAR['in-progress'] },
+  { label: 'Partial', count: stats.partial, color: STATUS_COLOR_VAR.partial },
+  { label: 'Not yet', count: stats.notYet, color: STATUS_COLOR_VAR['not-yet'] },
+  { label: 'Abandoned', count: stats.abandoned, color: STATUS_COLOR_VAR.abandoned },
+].filter((segment) => segment.count > 0);
+
+const barLabel =
+  stats.total === 0
+    ? 'No projects tracked yet.'
+    : segments.map((segment) => `${segment.label}: ${segment.count}`).join(', ');
+---
+
+<section aria-labelledby="stats-heading" class="mx-auto max-w-6xl px-4 py-8 sm:px-6">
+  <h2 id="stats-heading" class="text-xs font-bold uppercase tracking-[0.25em] text-faint">
+    // stats
+  </h2>
+
+  <div
+    class={`mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 ${
+      cells.length > 5 ? 'lg:grid-cols-6' : 'lg:grid-cols-5'
+    }`}
+  >
+    {
+      cells.map((cell) => (
+        <div class="card p-3">
+          <p class="flex items-center gap-1.5 text-[0.7rem] uppercase tracking-wider text-faint">
+            <span
+              class="inline-block h-2 w-2 rounded-[1px]"
+              style={`background: ${cell.color}`}
+              aria-hidden="true"></span>
+            {cell.label}
+          </p>
+          <p class="mt-1 text-2xl font-bold tabular-nums" style={`color: ${cell.color}`}>
+            {cell.value}
+          </p>
+        </div>
+      ))
+    }
+  </div>
+
+  <div class="mt-4">
+    {
+      stats.total > 0 ? (
+        <div
+          class="flex h-2.5 w-full overflow-hidden rounded-[2px] border border-line bg-surface"
+          role="img"
+          aria-label={`Status distribution — ${barLabel}.`}
+        >
+          {segments.map((segment) => (
+            <span
+              class="h-full"
+              style={`width: ${(segment.count / stats.total) * 100}%; background: ${segment.color};`}
+              title={`${segment.label}: ${segment.count}`}
+            ></span>
+          ))}
+        </div>
+      ) : (
+        <div class="flex h-2.5 items-center justify-center rounded-[2px] border border-dashed border-line-strong bg-surface">
+          <span class="px-2 text-[0.65rem] leading-none text-faint">// awaiting first entry</span>
+        </div>
+      )
+    }
+  </div>
+</section>

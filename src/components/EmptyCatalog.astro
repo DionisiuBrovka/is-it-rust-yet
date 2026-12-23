@@ -1,0 +1,37 @@
+---
+import Logo from './Logo.astro';
+import { withBase } from '../lib/urls';
+---
+
+<div class="card px-4 py-12 sm:px-6">
+  <div class="mx-auto max-w-lg text-center">
+    <Logo size={56} class="mx-auto text-accent" />
+
+    <div class="terminal mt-6 text-left">
+      <div class="terminal-bar" aria-hidden="true">
+        <span class="terminal-dot"></span>
+        <span class="terminal-dot"></span>
+        <span class="terminal-dot"></span>
+        <span class="terminal-title">iry — scan</span>
+      </div>
+      <div class="terminal-body">
+        <p><span class="t-prompt" aria-hidden="true">$</span> iry scan ./src/content/projects</p>
+        <p class="t-output">&gt; scanning… done.</p>
+        <p class="t-output">
+          &gt; found <span class="font-bold text-ink">0</span> projects
+        </p>
+        <p class="t-dim">&gt; the catalog is empty — it is waiting for its first entry.</p>
+      </div>
+    </div>
+
+    <p class="mx-auto mt-6 max-w-md text-sm leading-relaxed text-muted">
+      Every entry is a single YAML file. Add one and it shows up here — no site
+      code changes required.
+    </p>
+
+    <div class="mt-5 flex flex-wrap justify-center gap-3">
+      <a href={withBase('/contribute/')} class="btn btn-primary">Add the first project</a>
+      <a href={withBase('/about/')} class="btn">How statuses work</a>
+    </div>
+  </div>
+</div>

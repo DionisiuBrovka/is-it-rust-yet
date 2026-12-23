@@ -1,0 +1,298 @@
+---
+import Base from '../layouts/Base.astro';
+import { REPO_URL } from '../config';
+import { withBase } from '../lib/urls';
+---
+
+<Base
+  title="Contribute"
+  description="Add a project to the catalog: one YAML file per entry, no site code required."
+>
+  <div class="mx-auto max-w-3xl px-4 py-12 sm:px-6">
+    <h1 class="text-2xl font-bold text-ink">Contribute</h1>
+    <p class="mt-2 text-sm text-muted">
+      Every entry is a single YAML file in
+      <code>src/content/projects/</code>. Adding a project needs no site code
+      changes &mdash; just data.
+    </p>
+
+    <div class="prose mt-8">
+      <h2>How to add a project</h2>
+      <ol>
+        <li>
+          Fork (or clone) the repository:
+          <a href={REPO_URL} rel="noopener noreferrer" target="_blank">
+            {REPO_URL}
+          </a>
+        </li>
+        <li>
+          Create <code>src/content/projects/&lt;id&gt;.yaml</code>, where
+          <code>&lt;id&gt;</code> is the kebab-case file name (e.g.
+          <code>exampledb.yaml</code>). See the field reference below.
+        </li>
+        <li>Open a Pull Request.</li>
+      </ol>
+
+      <h2>YAML field reference</h2>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Field</th>
+            <th scope="col">Required</th>
+            <th scope="col">Type</th>
+            <th scope="col">Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>id</code></td>
+            <td>no</td>
+            <td>string</td>
+            <td>
+              Kebab-case slug; must match the file name. Derived from the file name
+              when omitted.
+            </td>
+          </tr>
+          <tr>
+            <td><code>name</code></td>
+            <td>yes</td>
+            <td>string</td>
+            <td>Display name of the original project.</td>
+          </tr>
+          <tr>
+            <td><code>description</code></td>
+            <td>yes</td>
+            <td>string</td>
+            <td>One or two sentences about the original project.</td>
+          </tr>
+          <tr>
+            <td><code>category</code></td>
+            <td>yes</td>
+            <td>enum</td>
+            <td>
+              One of: <code>operating-systems</code>, <code>system-utilities</code>,
+              <code>cli-tools</code>, <code>development-tools</code>,
+              <code>databases</code>, <code>networking</code>, <code>web</code>,
+              <code>browsers</code>, <code>desktop-applications</code>,
+              <code>multimedia</code>, <code>games</code>, <code>security</code>,
+              <code>infrastructure</code>, <code>libraries</code>,
+              <code>other</code>.
+            </td>
+          </tr>
+          <tr>
+            <td><code>languages</code></td>
+            <td>yes</td>
+            <td>string[]</td>
+            <td>
+              Original languages, e.g. <code>[C, C++]</code>. Must not be empty.
+            </td>
+          </tr>
+          <tr>
+            <td><code>website</code></td>
+            <td>no</td>
+            <td>URL</td>
+            <td>Project homepage.</td>
+          </tr>
+          <tr>
+            <td><code>repository</code></td>
+            <td>no</td>
+            <td>URL</td>
+            <td>Source repository of the original project.</td>
+          </tr>
+          <tr>
+            <td><code>license</code></td>
+            <td>no</td>
+            <td>string</td>
+            <td>License identifier, e.g. <code>MIT</code>, <code>Apache-2.0</code>.</td>
+          </tr>
+          <tr>
+            <td><code>status</code></td>
+            <td>yes</td>
+            <td>enum</td>
+            <td>
+              <code>rewritten</code>, <code>in-progress</code>, <code>partial</code>,
+              <code>not-yet</code>, or <code>abandoned</code> &mdash; see the
+              criteria on the
+              <a href={withBase('/about/')}>about page</a>.
+            </td>
+          </tr>
+          <tr>
+            <td><code>alternatives</code></td>
+            <td>no</td>
+            <td>object[]</td>
+            <td>
+              Rust implementations; defaults to <code>[]</code>. One entry per
+              independent effort. See the table below.
+            </td>
+          </tr>
+          <tr>
+            <td><code>tags</code></td>
+            <td>no</td>
+            <td>string[]</td>
+            <td>Free-form search keywords; defaults to <code>[]</code>.</td>
+          </tr>
+          <tr>
+            <td><code>sources</code></td>
+            <td>no</td>
+            <td>object[]</td>
+            <td>
+              Evidence for the entry; defaults to <code>[]</code>, but strongly
+              encouraged &mdash; every claim needs a citable source. Each entry is
+              <code>&#123; label, url &#125;</code>.
+            </td>
+          </tr>
+          <tr>
+            <td><code>updatedAt</code></td>
+            <td>yes</td>
+            <td>date</td>
+            <td>ISO date (<code>YYYY-MM-DD</code>) of the last data review.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Alternative fields</h3>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Field</th>
+            <th scope="col">Required</th>
+            <th scope="col">Type</th>
+            <th scope="col">Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>name</code></td>
+            <td>yes</td>
+            <td>string</td>
+            <td>Name of the Rust implementation.</td>
+          </tr>
+          <tr>
+            <td><code>description</code></td>
+            <td>yes</td>
+            <td>string</td>
+            <td>What it is and how it relates to the original project.</td>
+          </tr>
+          <tr>
+            <td><code>repository</code></td>
+            <td>no</td>
+            <td>URL</td>
+            <td>Repository of the Rust implementation.</td>
+          </tr>
+          <tr>
+            <td><code>website</code></td>
+            <td>no</td>
+            <td>URL</td>
+            <td>Homepage of the Rust implementation.</td>
+          </tr>
+          <tr>
+            <td><code>license</code></td>
+            <td>no</td>
+            <td>string</td>
+            <td>License identifier.</td>
+          </tr>
+          <tr>
+            <td><code>status</code></td>
+            <td>yes</td>
+            <td>enum</td>
+            <td>Same status enum as the project entry.</td>
+          </tr>
+          <tr>
+            <td><code>implementationType</code></td>
+            <td>yes</td>
+            <td>enum</td>
+            <td>
+              <code>official</code> (by the original maintainers),
+              <code>independent</code> (community), <code>reimplementation</code>
+              (aims to be compatible / drop-in), or <code>migration</code> (partial
+              migration of the original codebase).
+            </td>
+          </tr>
+          <tr>
+            <td><code>compatibility</code></td>
+            <td>yes</td>
+            <td>enum</td>
+            <td>
+              <code>none</code>, <code>low</code>, <code>partial</code>,
+              <code>high</code>, or <code>drop-in</code> (worst to best).
+            </td>
+          </tr>
+          <tr>
+            <td><code>stars</code></td>
+            <td>no</td>
+            <td>integer &ge; 0</td>
+            <td>GitHub stars snapshot, updated at build time.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Example entry</h2>
+      <p>
+        A clearly fictional example &mdash; <code>ExampleDB</code> does not exist.
+        Save it as <code>src/content/projects/exampledb.yaml</code>:
+      </p>
+      <pre><code># src/content/projects/exampledb.yaml
+id: exampledb
+name: ExampleDB
+description: A fictional embedded key-value store, used here as a documentation example.
+category: databases
+languages:
+  - C
+website: https://example.com/exampledb
+repository: https://github.com/example/exampledb
+license: MIT
+status: in-progress
+alternatives:
+  - name: rexdb-rs
+    description: Community reimplementation of the ExampleDB wire protocol and storage format.
+    repository: https://github.com/example/rexdb-rs
+    license: Apache-2.0
+    status: partial
+    implementationType: reimplementation
+    compatibility: high
+tags:
+  - embedded
+  - key-value
+sources:
+  - label: ExampleDB 2.0 release notes (rewrite announcement)
+    url: https://example.com/exampledb/releases/2.0
+  - label: rexdb-rs README
+    url: https://github.com/example/rexdb-rs
+updatedAt: 2026-12-23
+</code></pre>
+
+      <h2>Source requirements</h2>
+      <ul>
+        <li>Official documentation, release notes, announcements, or repositories only.</li>
+        <li>No rumors, no &ldquo;they are planning to&rdquo; blog posts, no SEO spam.</li>
+        <li>One source per claim where possible.</li>
+        <li>Every <code>sources[]</code> entry needs a <code>label</code> and a <code>url</code>.</li>
+      </ul>
+
+      <h2>Review process</h2>
+      <p>
+        CI validates the YAML against the schema &mdash; <code>pnpm build</code>
+        fails on invalid data, so a broken entry cannot merge. Maintainers then
+        check that sources are legitimate and that the status is justified by the
+        cited evidence.
+      </p>
+
+      <h2>Local development</h2>
+      <pre><code>pnpm install
+pnpm dev
+pnpm test
+pnpm check
+IRY_FIXTURES=1 pnpm build:fixtures
+</code></pre>
+      <p>
+        Test fixtures live in <code>tests/fixtures/projects</code> and are only
+        loaded with <code>IRY_FIXTURES=1</code>; they never ship in production
+        builds. For the full contributor guide, see
+        <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`} rel="noopener noreferrer" target="_blank">
+          CONTRIBUTING.md
+        </a>
+        in the repository.
+      </p>
+    </div>
+  </div>
+</Base>

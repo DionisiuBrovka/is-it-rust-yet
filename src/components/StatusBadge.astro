@@ -1,0 +1,45 @@
+---
+import type { Status } from '../lib/schema';
+import { STATUS_COLOR_VAR, STATUS_LABELS } from '../lib/constants';
+import Icon, { type IconName } from './Icon.astro';
+
+interface Props {
+  status: Status;
+  class?: string;
+}
+
+const { status, class: className } = Astro.props;
+
+const statusIcon: Record<Status, IconName> = {
+  rewritten: 'check',
+  'in-progress': 'progress',
+  partial: 'partial',
+  'not-yet': 'circle',
+  abandoned: 'x',
+};
+---
+
+<span
+  class={`status-badge ${className ?? ''}`}
+  style={`--status-color: ${STATUS_COLOR_VAR[status]}`}
+>
+  <Icon name={statusIcon[status]} size={12} />
+  {STATUS_LABELS[status]}
+</span>
+
+<style>
+  .status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    border: 1px solid color-mix(in srgb, var(--status-color) 45%, transparent);
+    background: color-mix(in srgb, var(--status-color) 12%, transparent);
+    color: var(--status-color);
+    border-radius: 3px;
+    padding: 0.05rem 0.45rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 1.6;
+    white-space: nowrap;
+  }
+</style>

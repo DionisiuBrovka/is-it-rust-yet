@@ -1,0 +1,25 @@
+# TEST FIXTURE — synthetic data. Loaded only when IRY_FIXTURES=1.
+name: Fixture Shell
+description: A fictional command shell used to exercise in-progress tracking.
+category: cli-tools
+languages:
+  - C
+  - Python
+license: GPL-3.0-or-later
+repository: https://github.com/example/fixture-shell
+status: in-progress
+alternatives:
+  - name: rustshell
+    description: Community effort migrating the shell core to Rust. Parser done, REPL in progress.
+    repository: https://github.com/example/rustshell
+    status: in-progress
+    implementationType: migration
+    compatibility: partial
+    stars: 300
+tags:
+  - fixture
+  - shell
+sources:
+  - label: rustshell roadmap
+    url: https://example.org/rustshell/roadmap
+updatedAt: 2026-12-01

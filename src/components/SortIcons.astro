@@ -1,0 +1,14 @@
+---
+import Icon from './Icon.astro';
+/**
+ * Neutral / ascending / descending glyph trio for sort controls.
+ * Visibility is toggled via CSS based on the parent's data-dir attribute
+ * (see the sort-icon rules in global.css).
+ */
+---
+
+<span class="sort-icons" aria-hidden="true">
+  <Icon name="sort-neutral" size={12} class="icon-neutral" />
+  <Icon name="sort-asc" size={12} class="icon-asc" />
+  <Icon name="sort-desc" size={12} class="icon-desc" />
+</span>

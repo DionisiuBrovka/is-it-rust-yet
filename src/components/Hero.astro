@@ -1,0 +1,61 @@
+---
+import Icon from './Icon.astro';
+import { SITE_TAGLINE } from '../config';
+import { withBase } from '../lib/urls';
+import type { CatalogStats } from '../lib/stats';
+
+interface Props {
+  stats: CatalogStats;
+}
+
+const { stats } = Astro.props;
+
+const projectWord = stats.total === 1 ? 'project' : 'projects';
+const statusLine =
+  stats.total === 0
+    ? 'status: awaiting contributions'
+    : `${stats.rewritten}/${stats.total} rewritten · ${stats.inProgress} in progress`;
+---
+
+<section class="border-b border-line">
+  <div
+    class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 md:grid-cols-2 md:items-center md:py-16"
+  >
+    <div>
+      <p class="text-sm font-medium text-accent">
+        <span aria-hidden="true">$</span> is-it-rust-yet --status
+      </p>
+      <h1 class="mt-2 text-3xl font-bold leading-tight tracking-tight md:text-4xl">
+        Is It <span class="text-accent">Rust</span> Yet?
+      </h1>
+      <p class="mt-3 max-w-prose text-muted">{SITE_TAGLINE}</p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href={`${withBase('/')}#catalog`} class="btn btn-primary">
+          Browse the catalog <Icon name="arrow-right" size={14} />
+        </a>
+        <a href={withBase('/contribute/')} class="btn">Add a project</a>
+      </div>
+    </div>
+
+    <div class="terminal">
+      <div class="terminal-bar" aria-hidden="true">
+        <span class="terminal-dot"></span>
+        <span class="terminal-dot"></span>
+        <span class="terminal-dot"></span>
+        <span class="terminal-title">iry — catalog status</span>
+      </div>
+      <div class="terminal-body">
+        <p><span class="t-prompt" aria-hidden="true">$</span> iry status --all</p>
+        <p class="t-output">&gt; scanning catalog…</p>
+        <p class="t-output">
+          &gt; found <span class="font-bold text-ink">{stats.total}</span> {projectWord}
+        </p>
+        <p class="t-dim">&gt; {statusLine}</p>
+        <p>
+          <span class="t-prompt" aria-hidden="true">$</span>
+          <span class="cursor-blink ml-1" aria-hidden="true"></span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

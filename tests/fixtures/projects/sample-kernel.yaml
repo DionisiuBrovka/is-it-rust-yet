@@ -1,0 +1,13 @@
+# TEST FIXTURE — synthetic data. Loaded only when IRY_FIXTURES=1.
+name: Sample Kernel
+description: A fictional educational kernel with no Rust work yet.
+category: operating-systems
+languages:
+  - C
+  - Assembly
+status: not-yet
+tags:
+  - fixture
+  - kernel
+sources: []
+updatedAt: 2026-09-30

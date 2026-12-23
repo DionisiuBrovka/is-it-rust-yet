@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import { withBase } from '../lib/urls';
+---
+
+<Base
+  title="404"
+  description="This page has not been rewritten yet."
+  noindex
+>
+  <section class="mx-auto max-w-3xl px-4 py-16 sm:px-6">
+    <h1 class="text-lg font-bold text-ink sm:text-xl">
+      <span class="text-accent">error[E404]</span>: page not found
+    </h1>
+
+    <div class="terminal mt-6">
+      <div class="terminal-bar" aria-hidden="true">
+        <span class="terminal-dot"></span>
+        <span class="terminal-dot"></span>
+        <span class="terminal-dot"></span>
+        <span class="terminal-title">iry --route /the/path/you/typed</span>
+      </div>
+      <pre class="terminal-body overflow-x-auto whitespace-pre"><span class="t-dim">  --&gt;</span> /the/path/you/typed:1:1
+   <span class="t-dim">|</span>
+ <span class="t-dim">1 |</span> /the/path/you/typed
+   <span class="t-dim">|</span> <span class="text-accent">^^^^^^^^^^^^^^^^^^</span> not found in catalog
+   <span class="t-dim">|</span>
+   <span class="t-output">= help: maybe it hasn't been rewritten yet</span>
+   <span class="t-output">= note: 0 routes matched; try the catalog instead</span></pre>
+    </div>
+
+    <p class="mt-6 text-sm leading-relaxed text-muted">
+      The page you asked for does not exist &mdash; or it has not been rewritten
+      yet. Either way, nothing here can fix it.
+    </p>
+
+    <div class="mt-5 flex flex-wrap gap-3">
+      <a href={`${withBase('/')}#catalog`} class="btn btn-primary">Back to catalog</a>
+      <a href={withBase('/about/')} class="btn">Read the methodology</a>
+    </div>
+  </section>
+</Base>

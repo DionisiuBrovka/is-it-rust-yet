@@ -1,0 +1,64 @@
+---
+import Logo from './Logo.astro';
+import Icon from './Icon.astro';
+import { REPO_URL, SITE_NAME } from '../config';
+import { withBase } from '../lib/urls';
+
+const navItems = [
+  { label: 'Catalog', href: `${withBase('/')}#catalog` },
+  { label: 'About', href: withBase('/about/') },
+  { label: 'Contribute', href: withBase('/contribute/') },
+];
+---
+
+<header class="sticky top-0 z-40 border-b border-line bg-canvas">
+  <div class="mx-auto flex h-14 max-w-6xl items-center gap-2 px-4 sm:gap-4 sm:px-6">
+    <a
+      href={withBase('/')}
+      class="flex shrink-0 items-center gap-2 font-bold text-ink transition-colors hover:text-accent"
+      aria-label={`${SITE_NAME} — home`}
+    >
+      <Logo size={20} class="text-accent" />
+      <span class="hidden sm:inline">{SITE_NAME}</span>
+    </a>
+
+    <nav class="ml-auto" aria-label="Main">
+      <ul class="flex items-center gap-0.5 text-sm">
+        {
+          navItems.map((item) => (
+            <li>
+              <a
+                href={item.href}
+                class="rounded-[3px] px-2 py-1 text-muted transition-colors hover:bg-surface hover:text-accent"
+              >
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <a
+      href={REPO_URL}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn btn-ghost px-1.5"
+      aria-label="GitHub repository (opens in a new tab)"
+      title="GitHub repository"
+    >
+      <Icon name="github" size={16} />
+    </a>
+
+    <button
+      type="button"
+      data-theme-toggle
+      class="btn btn-ghost px-1.5"
+      aria-label="Switch between light and dark theme"
+      title="Switch theme"
+    >
+      <Icon name="sun" size={16} class="hidden dark:inline" />
+      <Icon name="moon" size={16} class="inline dark:hidden" />
+    </button>
+  </div>
+</header>

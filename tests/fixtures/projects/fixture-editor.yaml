@@ -1,0 +1,25 @@
+# TEST FIXTURE — synthetic data. Loaded only when IRY_FIXTURES=1.
+name: Fixture Editor
+description: A fictional text editor with two independent Rust implementations.
+category: desktop-applications
+languages:
+  - Vala
+  - C
+license: LGPL-2.1-or-later
+status: rewritten
+alternatives:
+  - name: fixture-editor-rs
+    description: Official rewrite of the editor shell; plugins still legacy.
+    repository: https://github.com/example/fixture-editor-rs
+    license: LGPL-2.1-or-later
+    status: rewritten
+    implementationType: official
+    compatibility: high
+    stars: 4300
+  - name: edtry
+    description: Independent reimplementation aiming for drop-in config compatibility.
+    repository: https://github.com/oexample/edtry
+    status: in-progress
+    implementationType: reimplementation
+    compatibility: partial
+updatedAt: 2026-12-10

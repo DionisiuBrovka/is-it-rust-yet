@@ -1,0 +1,54 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import StatsBar from '../components/StatsBar.astro';
+import Catalog from '../components/Catalog.astro';
+import { computeStats } from '../lib/stats';
+import { extractFacets, toCatalogItem } from '../lib/catalog';
+import { SITE_NAME, SITE_TAGLINE } from '../config';
+
+// Test fixtures load only when IRY_FIXTURES=1 (see tests/fixtures/projects).
+const collection = process.env.IRY_FIXTURES === '1' ? 'fixtureProjects' : 'projects';
+const entries = await getCollection(collection);
+const items = entries.map(toCatalogItem);
+const stats = computeStats(items);
+const facets = extractFacets(items);
+
+const projectWord = stats.total === 1 ? 'project' : 'projects';
+const description = `${SITE_TAGLINE} Currently tracking ${stats.total} ${projectWord}.`;
+
+const jsonLd = Astro.site
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: SITE_NAME,
+      url: Astro.site.href,
+      description: SITE_TAGLINE,
+    }
+  : null;
+---
+
+<Base description={description}>
+  <Hero stats={stats} />
+  <StatsBar stats={stats} />
+
+  <section id="catalog">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="flex flex-wrap items-baseline justify-between gap-2 border-t border-line pt-8">
+        <h2 class="text-xs font-bold uppercase tracking-[0.25em] text-faint">// catalog</h2>
+        <p class="text-xs tabular-nums text-faint">
+          {stats.total} {projectWord}
+          {stats.total > 0 && <> · sorted A–Z by default</>}
+        </p>
+      </div>
+    </div>
+    <Catalog items={items} facets={facets} />
+  </section>
+
+  {
+    jsonLd && (
+      <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    )
+  }
+</Base>

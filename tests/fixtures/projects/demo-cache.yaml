@@ -1,0 +1,24 @@
+# TEST FIXTURE — synthetic data. Loaded only when IRY_FIXTURES=1.
+name: Demo Cache
+description: A fictional distributed cache whose Rust port was abandoned.
+category: infrastructure
+languages:
+  - Go
+website: https://example.org/democache
+status: abandoned
+alternatives:
+  - name: democache-rs
+    description: Independent Rust port, abandoned after the upstream API changed.
+    repository: https://github.com/example/democache-rs
+    license: MIT
+    status: abandoned
+    implementationType: independent
+    compatibility: low
+    stars: 12
+tags:
+  - fixture
+  - cache
+sources:
+  - label: democache-rs archive notice
+    url: https://github.com/example/democache-rs
+updatedAt: 2026-08-05

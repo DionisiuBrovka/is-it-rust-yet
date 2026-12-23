@@ -1,0 +1,127 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="About"
+  description="What this site is, how the catalog works, and the criteria behind every status."
+>
+  <div class="mx-auto max-w-3xl px-4 py-12 sm:px-6">
+    <h1 class="text-2xl font-bold text-ink">About</h1>
+    <p class="mt-2 text-sm text-muted">
+      Methodology, status criteria, and the honesty policy behind the numbers.
+    </p>
+
+    <div class="prose mt-8">
+      <h2>What this is</h2>
+      <p>
+        Every few years, a project announces that it has been &ldquo;rewritten in
+        Rust&rdquo;. Sometimes that&rsquo;s true. Sometimes it&rsquo;s a conference
+        talk. Sometimes the repository goes quiet six months later. This site keeps
+        score: a catalog of software that has been rewritten in Rust, is being
+        rewritten, or is still waiting for its turn.
+      </p>
+      <p>
+        The site itself is a static Astro build over a plain YAML catalog. No
+        database, no API keys, no newsletter popup asking you to subscribe to Rust
+        news.
+      </p>
+
+      <h2>Methodology</h2>
+      <ul>
+        <li>
+          One YAML entry per original project, stored in
+          <code>src/content/projects/</code>.
+        </li>
+        <li>
+          Each entry lists the project&rsquo;s original languages and one or more
+          Rust implementations (&ldquo;alternatives&rdquo;), because a single project
+          often has several independent Rust efforts: an official rewrite, a
+          community alternative, a compatible reimplementation, or a partial
+          migration of the original codebase.
+        </li>
+        <li>
+          Entries must cite their sources &mdash; release notes, announcements,
+          official documentation, or repositories. A claim without a link is just a
+          rumor with extra steps.
+        </li>
+        <li>
+          Stats are computed from the data at build time. There are no live API
+          calls anywhere.
+        </li>
+      </ul>
+
+      <h2>Status criteria</h2>
+      <p>Statuses describe the <strong>original project</strong>, not a single effort.</p>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Status</th>
+            <th scope="col">Criteria</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Rewritten</strong></td>
+            <td>
+              The project (or a mainstream replacement) has been fully rewritten in
+              Rust and is widely used.
+            </td>
+          </tr>
+          <tr>
+            <td><strong>In progress</strong></td>
+            <td>
+              An official or widely-used rewrite is actively under development
+              (recent commits or announcements).
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Partial</strong></td>
+            <td>
+              Only parts of the project (components or subsystems) are in Rust, or a
+              replacement covers a meaningful subset.
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Not yet</strong></td>
+            <td>No significant Rust effort exists; at best it is discussed.</td>
+          </tr>
+          <tr>
+            <td><strong>Abandoned</strong></td>
+            <td>A rewrite effort or replacement is dead or unmaintained.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Implementation types</h2>
+      <p>Each Rust implementation in <code>alternatives[]</code> is tagged with how it relates to the original:</p>
+      <ul>
+        <li><strong>Official</strong> &mdash; rewrite by the original project&rsquo;s maintainers.</li>
+        <li><strong>Independent</strong> &mdash; community project, unaffiliated with the original.</li>
+        <li><strong>Reimplementation</strong> &mdash; aims to be a compatible, drop-in replacement.</li>
+        <li><strong>Migration</strong> &mdash; the original project partially migrating pieces to Rust.</li>
+      </ul>
+
+      <h2>Compatibility levels</h2>
+      <p>How well an implementation matches the original, worst to best:</p>
+      <ul>
+        <li><strong>None</strong> &mdash; shares a name or an idea, nothing more.</li>
+        <li><strong>Low</strong> &mdash; inspired by the original but has diverged significantly.</li>
+        <li><strong>Partial</strong> &mdash; covers a meaningful subset of the original&rsquo;s features.</li>
+        <li><strong>High</strong> &mdash; covers most real-world workflows.</li>
+        <li><strong>Drop-in</strong> &mdash; designed as a replacement for the original.</li>
+      </ul>
+
+      <h2>An honesty note</h2>
+      <blockquote>
+        <p>
+          Every number on this site is a snapshot from contributor-maintained data,
+          updated when someone opens a pull request &mdash; not a live API call.
+          Statuses and star counts are only as fresh as the last review of their
+          entry (<code>updatedAt</code>). If something looks stale, the fix is a PR,
+          not a refresh button.
+        </p>
+      </blockquote>
+    </div>
+  </div>
+</Base>
